@@ -3,870 +3,985 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>杨CC</title>
+<meta name="description" content="杨CC，技术实践者。电子取证、渗透测试、全栈开发、古典术数。壹条杠数字资产分享中心创始人，邯郸 AI 星火荟联合发起人。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E5A6B'/%3E%3Crect x='14' y='18' width='16' height='6' rx='3' fill='%23fff'/%3E%3Crect x='34' y='18' width='16' height='6' rx='3' fill='%23fff'/%3E%3Crect x='14' y='29' width='36' height='6' rx='3' fill='%23fff'/%3E%3Crect x='14' y='40' width='16' height='6' rx='3' fill='%23fff'/%3E%3Crect x='34' y='40' width='16' height='6' rx='3' fill='%23fff'/%3E%3C/svg%3E">
 
-<!-- SEO Base -->
-<title>杨CC · 技术实践者 · 壹条杠创始人</title>
-<meta name="description" content="杨CC，壹条杠数字资产分享中心创始人、TRAE Fellow、邯郸AI星火荟联合发起人。五年司法鉴定经验，渗透测试与电子取证。">
-<meta name="theme-color" content="#0d0c0a">
+<!-- SEO -->
 <link rel="canonical" href="https://ycc77.cn/">
-
-<!-- Open Graph -->
+<meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="杨CC">
-<meta property="og:title" content="杨CC · 技术实践者 · 壹条杠创始人">
-<meta property="og:description" content="技术实践者。渗透测试、电子取证、占卜。壹条杠创始人。">
+<meta property="og:title" content="杨CC">
+<meta property="og:description" content="电子取证、渗透测试、全栈开发、古典术数。壹条杠数字资产分享中心创始人，邯郸 AI 星火荟联合发起人。">
 <meta property="og:url" content="https://ycc77.cn/">
-<meta property="og:image" content="https://ycc77.cn/favicon.svg">
-<meta property="profile:first_name" content="CC">
+<meta property="og:image" content="https://ycc77.cn/assets/og.png">
+<meta property="og:locale" content="zh_CN">
 <meta property="profile:username" content="ycc77cn">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="杨CC">
+<meta name="twitter:description" content="电子取证、渗透测试、全栈开发、古典术数。">
+<meta name="twitter:image" content="https://ycc77.cn/assets/og.png">
 
-<!-- JSON-LD Person structured data -->
+<script>document.documentElement.classList.add('js')</script>
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "杨CC",
-  "url": "https://ycc77.cn",
-  "sameAs": [
-    "https://github.com/ycc77cn",
-    "https://space.bilibili.com/500076166"
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://ycc77.cn/#person",
+      "name": "杨CC",
+      "alternateName": "YCC",
+      "url": "https://ycc77.cn/",
+      "image": "https://ycc77.cn/assets/portrait.jpg",
+      "jobTitle": "技术实践者",
+      "description": "电子取证、渗透测试、全栈开发、古典术数。壹条杠数字资产分享中心创始人。",
+      "email": "mailto:1041041042@qq.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "邯郸",
+        "addressRegion": "河北",
+        "addressCountry": "CN"
+      },
+      "sameAs": [
+        "https://space.bilibili.com/500076166",
+        "https://github.com/ycc77cn"
+      ],
+      "knowsAbout": [
+        "电子取证",
+        "渗透测试",
+        "全栈开发",
+        "人工智能培训",
+        "八字",
+        "梅花易数",
+        "大六壬",
+        "阳宅风水"
+      ],
+      "founder": { "@id": "https://ycc77.cn/#hyphen" },
+      "memberOf": [
+        { "@type": "Organization", "name": "TRAE" },
+        { "@type": "Organization", "name": "邯郸 AI 星火荟" }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ycc77.cn/#hyphen",
+      "name": "壹条杠数字资产分享中心",
+      "url": "https://hyphen.ycc77.cn/",
+      "description": "数字资产分享中心，分享软件、教程、源码、网安工具、设计模板等数字资源。完全免费，不收费、不登录、不注册。",
+      "founder": { "@id": "https://ycc77.cn/#person" }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://ycc77.cn/",
+      "url": "https://ycc77.cn/",
+      "name": "杨CC · 技术实践者",
+      "mainEntity": { "@id": "https://ycc77.cn/#person" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "杨CC是谁？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "杨CC，2001 年生，河北邯郸人，技术实践者。做电子取证、渗透测试与全栈开发；壹条杠数字资产分享中心创始人；TRAE Fellow、Trae 邯郸社区负责人、邯郸 AI 星火荟联合发起人。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "壹条杠是什么？收费吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "壹条杠数字资产分享中心，分享软件、教程、源码、网安工具、设计模板等数字资源。完全免费，不收费、不登录、不注册；任何人都可以发布。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "AI 星火荟是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "邯郸本地 AI 社区，做培训、落地、创客孵化和活动。杨CC 是联合发起人，对外合作以 AI 星火荟身份对接。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "能接哪些合作？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AI 职业技能培训、企业与院校 AI 落地、OPC 创客孵化、赛事与认证、AIGC 内容、信息安全与开发、活动沙龙与会展。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "AI 培训面向谁？讲什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "政企公职、企业岗位内训、技术专项、创作者和个人/团体陪跑。内容包括政务 AI 提效、公文材料、数据分析、办公智能体、Trae AI 编程、Linux、信息安全、渗透测试入门、AIGC 视频与提示词实战等。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "服务过哪些单位？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "这些是 AI 星火荟的合作与生态，不是杨CC 个人业绩。包括邯郸传媒中心（邯郸电视台）、OPC 社区、河北工程、邯大等本地院校。具体项目因保密不展开。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "取证 / 渗透能做什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "电子数据取证、证据链还原、加密与删除数据恢复；Web/内网渗透、红队演练、安全风险评估、数据安全科普。可公开的案例见实战部分。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "术数是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "八字、梅花易数、大六壬、阳宅风水。理法并重，不搞玄幻；是另一种理解结构、节律和取舍的方式。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "怎么联系？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "邮箱 1041041042@qq.com。也可以在 B站、GitHub 找到杨CC；合作请注明来意。"
+          }
+        }
+      ]
+    }
   ]
 }
 </script>
-
-<!-- Favicon：艮卦 -->
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230d0c0a'/%3E%3Crect x='12' y='18' width='40' height='6' fill='%23B24E33'/%3E%3Crect x='12' y='30' width='17' height='6' fill='%23F2EDE3'/%3E%3Crect x='35' y='30' width='17' height='6' fill='%23F2EDE3'/%3E%3Crect x='12' y='42' width='17' height='6' fill='%23F2EDE3'/%3E%3Crect x='35' y='42' width='17' height='6' fill='%23F2EDE3'/%3E%3C/svg%3E">
-
-<!-- GSAP CDN -->
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
-
 <style>
-/* ============================================================
-   finesse · register=brand · A=tinted-black+brick-red · B=900/300
-   C=stagger-list · D=GSAP-ScrollTrigger · E=刻铭极客
-   SOUL=7 SPECTACLE=5 DENSITY=4
-   ============================================================ */
-
-/* ========== 1. 基础变量 ========== */
-:root{
-  /* 背景层：近黑 tint 向 accent 偏一点，避免纯 #000 */
-  --bg-base:#0d0c0a;
-  --bg-tint:#121010;
-  --bg-deep:#080706;
-  /* 文字层：tint 向 accent 偏一点，避免纯 #fff */
-  --ink-1:#EAE6DF;       /* 主文字 */
-  --ink-2:#B8B1A4;       /* 次文字 */
-  --ink-3:#6B665D;       /* 标签/弱文字 */
-  --ink-4:#3D3933;       /* 分割线 */
-  /* accent：壹条杠品牌砖红，全站唯一 */
-  --accent:#B24E33;
-  --accent-soft:rgba(178,78,51,.12);
-  --accent-hot:#D66242;
-  /* 边框：translucent */
-  --hairline:rgba(234,230,223,.08);
-  --hairline-strong:rgba(234,230,223,.16);
-  /* 字体 */
-  --sans:'Space Grotesk',system-ui,-apple-system,sans-serif;
-  --serif:'Noto Serif SC','Source Han Serif SC',serif;
-  --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
-}
-
-/* ========== 2. 全局 reset ========== */
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{
-  font-size:16px;
-  -webkit-font-smoothing:antialiased;
-  -moz-osx-font-smoothing:grayscale;
-  scroll-behavior:smooth;
-}
-html,body{background:var(--bg-base);color:var(--ink-1);font-family:var(--sans);font-weight:400;line-height:1.6;overflow-x:clip}
-a{color:inherit;text-decoration:none;transition:color .18s ease}
-a:hover{color:var(--accent)}
-
-/* ========== 3. Substrate 层 ========== */
-
-/* 3.1 SVG 颗粒噪点层：全屏固定，static，kill flat vector slop */
-.grain{
-  position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.035;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.9 0 0 0 0 0.85 0 0 0 0 0.8 0 0 0 0.5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  background-repeat:repeat;background-size:240px 240px;
-}
-
-/* 3.2 暗角 vignette：radial gradient，集中视觉焦点 */
-.vignette{
-  position:fixed;inset:0;pointer-events:none;z-index:2;
-  background:radial-gradient(ellipse at 50% 0%,transparent 40%,var(--bg-deep) 100%);
-}
-
-/* 3.3 艮卦背景：超大、低 opacity、压在最底层 */
-.bg-gen{
-  position:fixed;inset:0;z-index:0;pointer-events:none;
-  display:flex;align-items:center;justify-content:center;
-  opacity:0;  /* 初始 0，由 GSAP 淡入 */
-}
-.bg-gen svg{
-  width:min(90vw,1200px);height:auto;
-  filter:grayscale(100%) brightness(0.35);
-}
-
-/* ========== 4. 导航 ========== */
-.nav{
-  position:fixed;top:0;left:0;right:0;z-index:100;
-  display:flex;align-items:center;justify-content:space-between;
-  padding:20px 36px;
-  transition:background .3s ease,backdrop-filter .3s ease;
-}
-.nav.scrolled{background:rgba(13,12,10,.85);backdrop-filter:blur(12px)}
-.nav-brand{
-  display:flex;align-items:center;gap:10px;
-  font-family:var(--mono);font-size:12px;color:var(--ink-3);
-  letter-spacing:.12em;text-transform:uppercase;
-}
-.nav-brand .logo-mini{width:20px;height:20px}
-.nav-links{display:flex;gap:28px;list-style:none}
-.nav-links a{
-  font-size:13px;color:var(--ink-2);font-weight:400;
-  position:relative;padding:4px 0;
-}
-.nav-links a::after{
-  content:"";position:absolute;left:0;right:0;bottom:-2px;
-  height:1px;background:var(--accent);
-  transform:scaleX(0);transform-origin:right;transition:transform .25s ease;
-}
-.nav-links a:hover{color:var(--ink-1)}
-.nav-links a:hover::after{transform:scaleX(1);transform-origin:left}
-
-/* ========== 5. Hero ========== */
-.hero{
-  position:relative;z-index:10;
-  min-height:100vh;
-  display:flex;flex-direction:column;justify-content:center;
-  padding:0 36px;max-width:1200px;margin:0 auto;
-}
-.hero-meta{
-  font-family:var(--mono);font-size:11px;color:var(--ink-3);
-  letter-spacing:.18em;text-transform:uppercase;margin-bottom:28px;
-}
-.hero-meta .dot{color:var(--accent)}
-.hero-title{
-  font-family:var(--serif);
-  font-size:clamp(56px,14vw,180px);
-  font-weight:900;line-height:.88;
-  letter-spacing:-.04em;
-  color:var(--ink-1);
-}
-.hero-title .char{display:inline-block}
-.hero-sub{
-  margin-top:28px;max-width:640px;
-  font-size:clamp(15px,2vw,20px);
-  color:var(--ink-2);line-height:1.7;
-  font-weight:300;
-}
-.hero-sub .accent{color:var(--accent)}
-.hero-tags{
-  margin-top:40px;display:flex;flex-wrap:wrap;gap:10px;
-}
-.tag{
-  font-family:var(--mono);font-size:11px;color:var(--ink-2);
-  padding:6px 14px;border:1px solid var(--hairline);border-radius:2px;
-  letter-spacing:.06em;
-  transition:border-color .18s ease,color .18s ease;
-}
-.tag:hover{border-color:var(--accent);color:var(--accent)}
-.hero-scroll{
-  position:absolute;bottom:36px;left:50%;transform:translateX(-50%);
-  font-family:var(--mono);font-size:11px;color:var(--ink-3);
-  letter-spacing:.18em;text-transform:uppercase;
-  display:flex;align-items:center;gap:8px;
-}
-.hero-scroll .line{
-  width:40px;height:1px;background:var(--ink-3);
-  animation:scrollLine 2.5s ease-in-out infinite;
-  transform-origin:left;
-}
-@keyframes scrollLine{
-  0%,100%{transform:scaleX(.2)}
-  50%{transform:scaleX(1)}
-}
-
-/* ========== 6. Section 通用 ========== */
-.section{
-  position:relative;z-index:10;
-  max-width:1200px;margin:0 auto;
-  padding:120px 36px;
-}
-.section-head{
-  display:flex;align-items:baseline;gap:16px;margin-bottom:56px;
-}
-.section-num{
-  font-family:var(--mono);font-size:13px;color:var(--accent);
-  letter-spacing:.14em;font-weight:700;
-}
-.section-title{
-  font-family:var(--serif);font-size:clamp(28px,4vw,44px);
-  font-weight:700;letter-spacing:-.02em;line-height:1.1;
-  color:var(--ink-1);
-}
-
-/* ========== 7. About ========== */
-.about-grid{
-  display:grid;grid-template-columns:1fr 1fr;gap:80px;
-}
-.about-text{font-size:16px;color:var(--ink-2);line-height:1.8;font-weight:300}
-.about-text p{margin-bottom:18px}
-.about-text strong{color:var(--ink-1);font-weight:500}
-.about-text .divider{
-  width:40px;height:1px;background:var(--accent);
-  margin:24px 0;
-}
-.about-list{list-style:none}
-.about-list li{
-  font-size:14px;color:var(--ink-2);padding:10px 0;
-  border-bottom:1px solid var(--hairline);
-  display:flex;align-items:center;gap:12px;
-}
-.about-list li::before{
-  content:"";width:5px;height:5px;border-radius:50%;
-  background:var(--accent);flex-shrink:0;
-}
-
-/* ========== 8. Works ========== */
-.works{
-  background:var(--bg-tint);
-  margin-top:0;
-}
-.works .section{padding:120px 36px}
-.works-list{list-style:none;display:flex;flex-direction:column}
-.work-item{
-  display:grid;grid-template-columns:80px 1fr auto;gap:32px;align-items:center;
-  padding:28px 0;border-bottom:1px solid var(--hairline);
-  transition:background .18s ease;
-}
-.work-item:first-child{border-top:1px solid var(--hairline)}
-.work-item:hover{background:rgba(178,78,51,.03)}
-.work-year{
-  font-family:var(--mono);font-size:13px;color:var(--ink-3);
-  font-weight:700;letter-spacing:.04em;
-}
-.work-info h3{
-  font-family:var(--serif);font-size:20px;font-weight:500;
-  color:var(--ink-1);margin-bottom:6px;
-}
-.work-info p{
-  font-size:14px;color:var(--ink-2);line-height:1.6;font-weight:300;
-}
-.work-info .work-meta{
-  margin-top:10px;font-family:var(--mono);font-size:11px;
-  color:var(--ink-3);letter-spacing:.06em;
-}
-.work-tag{
-  font-family:var(--mono);font-size:11px;padding:4px 10px;
-  border:1px solid var(--hairline);border-radius:2px;
-  color:var(--ink-3);letter-spacing:.04em;
-}
-
-/* ========== 9. Skills ========== */
-.skills-grid{
-  display:grid;grid-template-columns:repeat(3,1fr);gap:24px;
-}
-.skill-card{
-  padding:28px;border:1px solid var(--hairline);border-radius:0;
-  transition:border-color .22s ease,transform .22s ease;
-  position:relative;overflow:hidden;
-}
-.skill-card::before{
-  content:"";position:absolute;top:0;left:0;right:0;height:2px;
-  background:linear-gradient(90deg,var(--accent),transparent);
-  opacity:0;transition:opacity .22s ease;
-}
-.skill-card:hover{border-color:var(--hairline-strong);transform:translateY(-2px)}
-.skill-card:hover::before{opacity:1}
-.skill-card .skill-num{
-  font-family:var(--mono);font-size:11px;color:var(--accent);
-  letter-spacing:.12em;margin-bottom:14px;
-}
-.skill-card h3{
-  font-family:var(--serif);font-size:16px;font-weight:500;
-  color:var(--ink-1);margin-bottom:10px;
-}
-.skill-card p{
-  font-size:13px;color:var(--ink-2);line-height:1.6;font-weight:300;
-}
-.skill-card ul{
-  list-style:none;margin-top:14px;padding-top:14px;
-  border-top:1px solid var(--hairline);
-}
-.skill-card ul li{
-  font-size:12px;color:var(--ink-3);font-family:var(--mono);
-  padding:3px 0;letter-spacing:.02em;
-}
-
-/* ========== 10. Project ========== */
-.project{
-  background:var(--bg-tint);
-  padding:80px 36px;margin-top:0;
-}
-.project-inner{
-  max-width:1200px;margin:0 auto;
-  padding:60px;border:1px solid var(--hairline);
-  display:grid;grid-template-columns:auto 1fr auto;gap:60px;align-items:center;
-  transition:border-color .22s ease;
-}
-.project-inner:hover{border-color:var(--hairline-strong)}
-.project-logo{width:80px;height:80px}
-.project-info h3{
-  font-family:var(--serif);font-size:clamp(22px,3vw,32px);font-weight:500;
-  color:var(--ink-1);margin-bottom:8px;letter-spacing:-.01em;
-}
-.project-info p{
-  font-size:15px;color:var(--ink-2);line-height:1.7;font-weight:300;
-  margin-bottom:14px;
-}
-.project-info .project-meta{
-  font-family:var(--mono);font-size:11px;color:var(--ink-3);
-  letter-spacing:.08em;text-transform:uppercase;
-}
-.project-cta{
-  font-family:var(--mono);font-size:12px;padding:14px 28px;
-  border:1px solid var(--accent);border-radius:2px;
-  color:var(--accent);letter-spacing:.08em;text-transform:uppercase;
-  white-space:nowrap;
-  transition:background .22s ease,color .22s ease;
-}
-.project-cta:hover{background:var(--accent);color:var(--bg-base)}
-
-/* ========== 11. Links ========== */
-.links-grid{
-  display:grid;grid-template-columns:repeat(2,1fr);gap:16px;
-}
-.link-item{
-  display:flex;align-items:center;gap:16px;
-  padding:22px;border:1px solid var(--hairline);
-  transition:border-color .22s ease,background .22s ease;
-}
-.link-item:hover{border-color:var(--hairline-strong);background:rgba(178,78,51,.03)}
-.link-icon{
-  width:36px;height:36px;flex-shrink:0;
-  display:flex;align-items:center;justify-content:center;
-  color:var(--ink-3);
-}
-.link-info h4{
-  font-size:14px;color:var(--ink-1);font-weight:500;margin-bottom:2px;
-}
-.link-info .link-url{
-  font-family:var(--mono);font-size:11px;color:var(--ink-3);letter-spacing:.04em;
-}
-.link-arrow{
-  margin-left:auto;color:var(--ink-3);font-size:18px;
-  transition:transform .22s ease,color .22s ease;
-}
-.link-item:hover .link-arrow{transform:translateX(6px);color:var(--accent)}
-
-/* ========== 12. Footer ========== */
-.footer{
-  position:relative;z-index:10;
-  max-width:1200px;margin:0 auto;
-  padding:60px 36px 36px;
-  border-top:1px solid var(--hairline);
-}
-.footer-top{
-  display:flex;align-items:center;justify-content:space-between;
-  margin-bottom:32px;
-}
-.footer-brand{
-  font-family:var(--serif);font-size:20px;font-weight:500;
-  color:var(--ink-1);letter-spacing:-.01em;
-}
-.footer-beian{
-  font-family:var(--mono);font-size:11px;color:var(--ink-3);
-  letter-spacing:.06em;text-transform:uppercase;
-}
-.footer-beian a{color:var(--ink-3)}
-.footer-beian a:hover{color:var(--accent)}
-.footer-bottom{
-  font-family:var(--mono);font-size:11px;color:var(--ink-4);
-  letter-spacing:.08em;text-transform:uppercase;
-  text-align:center;padding-top:20px;border-top:1px solid var(--hairline);
-}
-
-/* ========== 13. 滚动动画初始态 ========== */
-.reveal{opacity:0;transform:translateY(24px)}
-.reveal-x{opacity:0;transform:translateX(-32px)}
-.reveal-scale{opacity:0;transform:scale(.96)}
-
-/* ========== 14. Mobile ========== */
-@media (max-width:768px){
-  .nav{padding:16px 20px}
-  .nav-links{display:none}
-  .hero{padding:0 20px}
-  .section{padding:80px 20px}
-  .about-grid{grid-template-columns:1fr;gap:40px}
-  .skills-grid{grid-template-columns:1fr;gap:16px}
-  .work-item{grid-template-columns:1fr;gap:12px;padding:22px 0}
-  .work-year{font-size:11px}
-  .project-inner{grid-template-columns:1fr;gap:24px;padding:40px 24px;text-align:center}
-  .project-logo{margin:0 auto}
-  .project-cta{margin:0 auto}
-  .links-grid{grid-template-columns:1fr}
-  .footer-top{flex-direction:column;gap:16px;text-align:center}
-  .hero-scroll{display:none}
-}
-@media (max-width:375px){
-  .skills-grid{gap:12px}
-  .skill-card{padding:20px}
-}
-
-/* ========== 15. prefers-reduced-motion ========== */
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{
-    animation-duration:.01ms !important;
-    transition-duration:.01ms !important;
+  :root{
+    --bg:#FAFAF7;
+    --surface:#FFFFFF;
+    --ink:#171716;
+    --ink-2:#4F4E49;
+    --muted:#8A887F;
+    --line:#E6E3DB;
+    --line-2:#F0EEE8;
+    --accent:#0E5A6B;
+    --accent-2:#0B4552;
+    --accent-soft:#E9F2F2;
+    --dark:#0F2E33;
+    --dark-2:#0A2226;
+    --sans:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+    --mono:ui-monospace,"JetBrains Mono",Consolas,monospace;
   }
-  .reveal,.reveal-x,.reveal-scale{opacity:1;transform:none}
-}
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--bg);color:var(--ink);font-family:var(--sans);
+    font-weight:400;line-height:1.65;overflow-x:clip;
+    -webkit-font-smoothing:antialiased;
+    background-image:radial-gradient(42% 32% at 100% 0%,rgba(14,90,107,.045),transparent 70%);
+  }
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  ::selection{background:var(--accent);color:#fff}
 
-/* ========== 16. 滚动条美化 ========== */
-::-webkit-scrollbar{width:8px}
-::-webkit-scrollbar-track{background:var(--bg-base)}
-::-webkit-scrollbar-thumb{background:var(--ink-4);border-radius:2px}
-::-webkit-scrollbar-thumb:hover{background:var(--ink-3)}
+  [id]{scroll-margin-top:72px}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 5vw}
+  .mono{font-family:var(--mono);letter-spacing:.14em;text-transform:uppercase}
+  .tri{display:inline-block;flex-shrink:0}
+
+  /* ========== Header ========== */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:#FAFAF7;
+    border-bottom:1px solid var(--line-2);
+  }
+  .header-inner{
+    max-width:1240px;margin:0 auto;padding:0 5vw;height:64px;
+    display:flex;align-items:center;justify-content:space-between;gap:24px;
+  }
+  .brand{display:flex;align-items:center;gap:10px;color:var(--ink)}
+  .brand .tri{width:17px;height:17px;color:var(--accent)}
+  .brand b{font-size:15px;font-weight:600;letter-spacing:-.01em}
+  .brand .en{font:400 9px/1 var(--mono);letter-spacing:.22em;color:var(--muted);text-transform:uppercase}
+  .nav{display:flex;align-items:center;gap:26px}
+  .nav a{font-size:12.5px;color:var(--ink-2);transition:color .2s}
+  .nav a:hover{color:var(--accent)}
+  .header-cta{
+    padding:9px 16px;border-radius:999px;background:var(--accent);color:#fff;
+    font-size:11.5px;font-weight:500;transition:background .2s,transform .2s;
+  }
+  .header-cta:hover{background:var(--accent-2);transform:translateY(-1px)}
+  @media(max-width:820px){.nav{display:none}}
+  @media(max-width:520px){.header-inner{height:58px;padding:0 22px}.brand .en{display:none}}
+
+  /* ========== Hero ========== */
+  .hero{
+    max-width:1240px;margin:0 auto;padding:82px 5vw 68px;
+    display:grid;grid-template-columns:1.08fr .92fr;gap:6vw;align-items:center;
+    min-height:76vh;
+  }
+  .eyebrow{
+    display:flex;align-items:center;gap:10px;
+    font:400 10px/1 var(--mono);letter-spacing:.16em;color:var(--muted);text-transform:uppercase;
+  }
+  .eyebrow .tri{width:13px;height:13px;color:var(--accent)}
+  .eyebrow .sep{color:#CFCCC4}
+  .hero h1{
+    margin-top:22px;
+    font-size:clamp(76px,10.5vw,132px);
+    line-height:.92;letter-spacing:-.055em;font-weight:700;
+  }
+  .hero h1 .cc{color:var(--accent)}
+  .hero-sub{
+    margin-top:22px;
+    font-size:14px;color:var(--ink-2);line-height:1.9;
+    display:flex;flex-wrap:wrap;gap:4px 14px;
+  }
+  .hero-sub span{position:relative;padding-right:14px}
+  .hero-sub span:not(:last-child)::after{content:"";position:absolute;right:0;top:50%;width:3px;height:3px;border-radius:50%;background:#C9C6BD;transform:translateY(-50%)}
+  .hero-lede{margin-top:20px;max-width:46ch;font-size:14.5px;line-height:1.95;color:var(--ink-2)}
+  .hero-lede strong{color:var(--ink);font-weight:500}
+
+  .roles{margin-top:30px;border-top:1px solid var(--line);max-width:560px}
+  .role{display:grid;grid-template-columns:78px 1fr;gap:16px;padding:11px 0;border-bottom:1px solid var(--line-2);align-items:baseline}
+  .role span{font:400 8.5px/1.5 var(--mono);letter-spacing:.16em;color:var(--muted);text-transform:uppercase}
+  .role b{font-size:13px;font-weight:500;color:var(--ink)}
+  .role b em{font-style:normal;color:var(--accent)}
+
+  .hero-actions{display:flex;align-items:center;gap:14px;margin-top:28px;flex-wrap:wrap}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:13px 22px;border-radius:8px;font-size:12.5px;font-weight:500;
+    transition:background .2s,border-color .2s,transform .2s,color .2s;
+  }
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{background:var(--accent-2);transform:translateY(-1px)}
+  .btn-ghost{border:1px solid var(--line);color:var(--ink-2);background:transparent}
+  .btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+
+  /* 右侧照片 */
+  .hero-visual{position:relative;display:flex;justify-content:flex-end}
+  .portrait{
+    position:relative;width:min(32vw,370px);
+    border:1px solid var(--line);border-radius:18px;overflow:hidden;
+    background:var(--surface);
+    box-shadow:0 24px 60px -32px rgba(23,23,22,.28);
+  }
+  .portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:58% 45%}
+  .portrait-mark{
+    position:absolute;left:14px;bottom:14px;width:40px;height:40px;border-radius:9px;
+    background:rgba(250,250,247,.92);display:grid;place-items:center;
+    border:1px solid rgba(255,255,255,.5);
+  }
+  .portrait-mark .tri{width:19px;height:19px;color:var(--accent)}
+  .portrait-cap{
+    position:absolute;right:14px;bottom:14px;
+    padding:5px 9px;border-radius:6px;background:rgba(15,46,51,.72);
+    font:400 8px/1 var(--mono);letter-spacing:.16em;color:#fff;text-transform:uppercase;
+  }
+  .portrait-meta{margin-top:12px;display:flex;justify-content:space-between;gap:12px;font:400 9px/1.5 var(--mono);letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+  .portrait-meta .ok{display:inline-flex;align-items:center;gap:6px;color:var(--accent)}
+  .portrait-meta .ok::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--accent)}
+  @media(max-width:920px){
+    .hero{grid-template-columns:1fr;gap:46px;padding-top:64px;min-height:auto}
+    .hero-visual{justify-content:flex-start}
+    .portrait{width:min(76vw,360px)}
+  }
+  @media(max-width:560px){
+    .hero{padding:48px 22px 46px}
+    .hero h1{font-size:clamp(64px,19vw,96px)}
+    .role{grid-template-columns:68px 1fr;gap:12px}
+    .hero-actions .btn{flex:1;justify-content:center}
+    .portrait{width:min(84vw,340px)}
+  }
+
+  /* ========== 壹条杠醒目条 ========== */
+  .band{background:var(--dark);color:#F2F5F3;border-top:3px solid var(--accent)}
+  .band-inner{
+    max-width:1240px;margin:0 auto;padding:54px 5vw;
+    display:grid;grid-template-columns:auto 1fr auto;gap:40px;align-items:center;
+  }
+  .band-logo{
+    width:76px;height:76px;border:1px solid rgba(255,255,255,.22);border-radius:14px;
+    display:grid;place-items:center;background:rgba(255,255,255,.04);
+  }
+  .band-logo .tri{width:34px;height:34px;color:#F2F5F3}
+  .band-label{font:400 9px/1 var(--mono);letter-spacing:.2em;color:#7FC3CD;text-transform:uppercase}
+  .band h2{margin-top:10px;font-size:clamp(26px,3.4vw,42px);line-height:1.15;letter-spacing:-.03em;font-weight:700;color:#fff}
+  .band p{margin-top:10px;max-width:64ch;font-size:13px;line-height:1.8;color:rgba(242,245,243,.7)}
+  .band-url{margin-top:9px;font:400 9px/1 var(--mono);letter-spacing:.16em;color:rgba(127,195,205,.85);text-transform:uppercase}
+  .band-cta{
+    padding:13px 22px;border-radius:8px;background:#F2F5F3;color:var(--dark);
+    font-size:12.5px;font-weight:500;white-space:nowrap;
+    transition:background .2s,transform .2s;
+  }
+  .band-cta:hover{background:#fff;transform:translateY(-1px)}
+  @media(max-width:860px){
+    .band-inner{grid-template-columns:auto 1fr;gap:22px;padding:38px 5vw}
+    .band-logo{width:62px;height:62px;border-radius:12px}
+    .band-logo .tri{width:28px;height:28px}
+    .band-cta{grid-column:2;justify-self:start}
+  }
+  @media(max-width:520px){
+    .band-inner{padding:32px 22px;grid-template-columns:1fr;gap:18px}
+    .band-cta{grid-column:1}
+  }
+
+  /* ========== Section 通用 ========== */
+  .section{max-width:1240px;margin:0 auto;padding:96px 5vw}
+  .section-head{display:grid;grid-template-columns:52px 1fr auto;gap:18px;align-items:end;padding-bottom:16px;border-bottom:1px solid var(--line)}
+  .section-num{font:500 10px/1 var(--mono);letter-spacing:.16em;color:var(--accent)}
+  .section-title{font-size:clamp(28px,3.4vw,40px);line-height:1.1;letter-spacing:-.035em;font-weight:700}
+  .section-note{font-size:11px;line-height:1.7;color:var(--muted);text-align:right;max-width:34ch}
+  @media(max-width:720px){
+    .section{padding:72px 22px}
+    .section-head{grid-template-columns:34px 1fr;gap:12px}
+    .section-note{grid-column:2;text-align:left;margin-top:4px}
+  }
+
+  .reveal{transition:opacity .6s ease,transform .6s ease}
+  .js .reveal{opacity:0;transform:translateY(16px)}
+  .js .reveal.in{opacity:1;transform:none}
+
+  /* ========== 关于 ========== */
+  .about-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:7vw;margin-top:44px;align-items:start}
+  .about-statement{font-size:clamp(30px,3.9vw,48px);line-height:1.4;letter-spacing:-.035em;font-weight:700}
+  .about-statement .soft{color:var(--muted)}
+  .about-body p{font-size:14.5px;line-height:1.95;color:var(--ink-2);max-width:48ch;margin-bottom:18px}
+  .about-body p strong{color:var(--ink);font-weight:500}
+  .about-body .more{display:inline-flex;align-items:center;gap:8px;margin-top:4px;font:400 9px/1 var(--mono);letter-spacing:.18em;color:var(--accent);text-transform:uppercase}
+  .about-body .more .l{width:26px;height:1px;background:var(--accent);transition:width .25s}
+  .about-body .more:hover .l{width:44px}
+  .tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:42px}
+  .tag{padding:7px 12px;border:1px solid var(--line);border-radius:6px;font-size:11px;color:var(--ink-2);transition:border-color .2s,color .2s}
+  .tag:hover{border-color:var(--accent);color:var(--accent)}
+  @media(max-width:860px){.about-grid{grid-template-columns:1fr;gap:28px}}
+
+  /* ========== 实战 ========== */
+  .work-list{margin-top:8px}
+  .work-row{
+    display:grid;grid-template-columns:64px 1fr auto;gap:24px;align-items:center;
+    padding:22px 0;border-bottom:1px solid var(--line);
+    transition:background .2s;
+  }
+  .work-row:first-child{border-top:1px solid var(--line)}
+  .work-row:hover{background:#F4F2EC}
+  .work-year{font:400 10.5px/1 var(--mono);letter-spacing:.1em;color:var(--accent)}
+  .work-title{font-size:17px;font-weight:500;letter-spacing:-.015em;margin-bottom:4px}
+  .work-desc{font-size:12.5px;line-height:1.75;color:var(--muted);max-width:64ch}
+  .work-tag{font-size:10px;padding:5px 9px;border:1px solid var(--line);border-radius:5px;color:var(--muted);white-space:nowrap;transition:border-color .2s,color .2s}
+  .work-row:hover .work-tag{border-color:var(--accent);color:var(--accent)}
+  @media(max-width:700px){
+    .work-row{grid-template-columns:1fr;gap:6px;padding:18px 0}
+    .work-tag{justify-self:start;margin-top:4px}
+  }
+
+  /* ========== 能力 ========== */
+  .skill-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+  .skill-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:26px;transition:border-color .2s,box-shadow .2s}
+  .skill-card:hover{border-color:#C9DBDB;box-shadow:0 10px 28px -24px rgba(23,23,22,.25)}
+  .skill-num{font:500 8.5px/1 var(--mono);letter-spacing:.18em;color:var(--accent)}
+  .skill-card h3{font-size:17px;font-weight:600;letter-spacing:-.01em;margin-top:11px}
+  .skill-card p{font-size:12.5px;line-height:1.8;color:var(--muted);margin-top:8px}
+  .skill-card ul{list-style:none;margin-top:14px;padding-top:12px;border-top:1px solid var(--line-2)}
+  .skill-card li{font-size:11.5px;color:var(--ink-2);padding:3px 0}
+  .skill-card li::before{content:"";display:inline-block;width:4px;height:4px;border-radius:50%;background:var(--accent);margin-right:8px;vertical-align:2px}
+  @media(max-width:720px){.skill-grid{grid-template-columns:1fr}}
+
+  /* ========== 术数 ========== */
+  .divination{background:var(--accent-soft);border-top:1px solid #DCE8E8;border-bottom:1px solid #DCE8E8}
+  .div-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:36px;border-top:1px solid #CFE0E0}
+  .div-item{padding:22px 22px 4px;border-left:1px solid #CFE0E0}
+  .div-item:first-child{border-left:0;padding-left:0}
+  .div-item h3{font-size:14px;font-weight:600;color:var(--ink)}
+  .div-item p{font-size:11.5px;line-height:1.75;color:var(--muted);margin-top:6px;max-width:22ch}
+  .div-note{margin-top:22px;font:400 9px/1.7 var(--mono);letter-spacing:.12em;color:var(--accent);text-transform:uppercase}
+  @media(max-width:860px){
+    .div-grid{grid-template-columns:1fr 1fr;border-top:0}
+    .div-item{border-top:1px solid #CFE0E0;border-left:0;padding:18px 0}
+    .div-item:nth-child(even){padding-left:20px;border-left:1px solid #CFE0E0}
+  }
+  @media(max-width:500px){.div-grid{grid-template-columns:1fr}.div-item:nth-child(even){padding-left:0;border-left:0}}
+
+  /* ========== 服务 ========== */
+  .services-lede{max-width:62ch;margin-top:22px;font-size:14px;line-height:1.9;color:var(--ink-2)}
+  .services-lede strong{color:var(--accent);font-weight:500}
+  .service-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+  .service-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:26px;transition:border-color .2s,box-shadow .2s}
+  .service-card:hover{border-color:#C9DBDB;box-shadow:0 10px 28px -24px rgba(23,23,22,.25)}
+  .service-head{display:flex;align-items:baseline;gap:10px}
+  .service-num{font:500 8.5px/1 var(--mono);letter-spacing:.16em;color:var(--accent)}
+  .service-card h3{font-size:17px;font-weight:600;letter-spacing:-.01em}
+  .service-card p{font-size:12.5px;line-height:1.8;color:var(--muted);margin-top:8px}
+  .service-card ul{list-style:none;margin-top:12px;padding-top:12px;border-top:1px solid var(--line-2)}
+  .service-card li{position:relative;font-size:11.5px;line-height:1.75;color:var(--ink-2);padding:3px 0 3px 13px}
+  .service-card li::before{content:"";position:absolute;left:0;top:10px;width:4px;height:4px;border-radius:50%;background:var(--accent)}
+  .services-note{margin-top:22px;font:400 9px/1.7 var(--mono);letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+  @media(max-width:820px){.service-grid{grid-template-columns:1fr}}
+
+  /* ========== 社区 ========== */
+  .community-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+  .community-block{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:28px}
+  .community-block h3{font-size:16px;font-weight:600;margin-bottom:12px}
+  .community-block ul{list-style:none}
+  .community-block li{font-size:13px;color:var(--ink-2);padding:7px 0;border-bottom:1px solid var(--line-2)}
+  .community-block li:last-child{border-bottom:0}
+  .community-block p{margin-top:12px;font-size:11.5px;line-height:1.8;color:var(--muted)}
+  @media(max-width:760px){.community-grid{grid-template-columns:1fr}}
+
+  /* ========== 证书 ========== */
+  .cert-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+  .cert{border:1px solid var(--line);border-radius:10px;padding:16px 18px;background:var(--surface)}
+  .cert span{display:block;font:400 8px/1 var(--mono);letter-spacing:.16em;color:var(--muted);text-transform:uppercase;margin-bottom:8px}
+  .cert b{font-size:13px;font-weight:500;color:var(--ink)}
+  @media(max-width:720px){.cert-strip{grid-template-columns:1fr}}
+
+  /* ========== FAQ ========== */
+  .faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;margin-top:28px}
+  .faq-item{padding:18px 0;border-bottom:1px solid var(--line)}
+  .faq-item h3{font-size:14px;font-weight:600;color:var(--ink)}
+  .faq-item p{margin-top:7px;font-size:12.5px;line-height:1.85;color:var(--muted);max-width:52ch}
+  @media(max-width:760px){.faq-grid{grid-template-columns:1fr;gap:0}}
+
+  .free{display:inline-block;vertical-align:middle;margin-left:10px;padding:4px 9px;border-radius:5px;background:rgba(127,195,205,.16);border:1px solid rgba(127,195,205,.5);color:#BEE9EF;font:500 9px/1 var(--mono);letter-spacing:.12em;white-space:nowrap}
+  .confidential{font-size:11.5px!important;color:var(--muted)!important;border-left:2px solid var(--line);padding-left:10px;margin-top:2px!important}
+
+  /* ========== 联系 ========== */
+  .contact{max-width:1240px;margin:0 auto;padding:96px 5vw 64px}
+  .contact-label{font:500 10px/1 var(--mono);letter-spacing:.16em;color:var(--accent);text-transform:uppercase}
+  .contact h2{font-size:clamp(48px,7vw,88px);line-height:1;letter-spacing:-.05em;font-weight:700;margin-top:18px}
+  .contact h2 .accent{color:var(--accent)}
+  .contact-mail{display:inline-block;margin-top:20px;font-size:clamp(19px,2.2vw,26px);color:var(--ink);border-bottom:1px solid var(--ink);padding-bottom:3px;transition:color .2s,border-color .2s}
+  .contact-mail:hover{color:var(--accent);border-color:var(--accent)}
+  .contact-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px}
+  .contact-links a{display:inline-flex;align-items:center;gap:7px;padding:9px 15px;border:1px solid var(--line);border-radius:7px;font-size:11.5px;color:var(--ink-2);transition:border-color .2s,color .2s,background .2s}
+  .contact-links a:hover{border-color:var(--accent);color:var(--accent)}
+  .contact-links a i{font-style:normal;color:var(--accent)}
+  @media(max-width:520px){.contact{padding:72px 22px 48px}}
+
+  footer{border-top:1px solid var(--line-2)}
+  .footer-inner{
+    max-width:1240px;margin:0 auto;padding:22px 5vw 34px;
+    display:flex;justify-content:space-between;gap:16px;align-items:center;
+    font:400 9px/1.6 var(--mono);letter-spacing:.14em;color:var(--muted);text-transform:uppercase;
+  }
+  .footer-inner .tri{width:13px;height:13px;color:var(--accent);vertical-align:-2px;margin-right:6px}
+  @media(max-width:520px){.footer-inner{flex-direction:column;align-items:flex-start;padding:18px 22px 28px}}
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .reveal{opacity:1 !important;transform:none !important;transition:none !important}
+  }
 </style>
 </head>
-
 <body>
 
-<!-- ============ Substrate 层 ============ -->
-<div class="grain" aria-hidden="true"></div>
-<div class="bg-gen" aria-hidden="true">
-  <!-- 艮卦 SVG：底色改近黑、上阴爻改 accent 砖红、下两截阳爻改浅色 -->
-  <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <rect width="64" height="64" fill="#0d0c0a"/>
-    <rect x="12" y="18" width="40" height="6" fill="#B24E33"/>
-    <rect x="12" y="30" width="17" height="6" fill="#EAE6DF"/>
-    <rect x="35" y="30" width="17" height="6" fill="#EAE6DF"/>
-    <rect x="12" y="42" width="17" height="6" fill="#EAE6DF"/>
-    <rect x="35" y="42" width="17" height="6" fill="#EAE6DF"/>
-  </svg>
-</div>
-<div class="vignette" aria-hidden="true"></div>
+<!-- 坎卦：上断、中实、下断 -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="kan" viewBox="0 0 24 24">
+    <rect x="2" y="4.5" width="8.6" height="2.7" rx="1.35" fill="currentColor"/>
+    <rect x="13.4" y="4.5" width="8.6" height="2.7" rx="1.35" fill="currentColor"/>
+    <rect x="2" y="10.65" width="20" height="2.7" rx="1.35" fill="currentColor"/>
+    <rect x="2" y="16.8" width="8.6" height="2.7" rx="1.35" fill="currentColor"/>
+    <rect x="13.4" y="16.8" width="8.6" height="2.7" rx="1.35" fill="currentColor"/>
+  </symbol>
+  <!-- 艮卦：上实、中断、下断 -->
+  <symbol id="gen" viewBox="0 0 24 24">
+    <rect x="2" y="4.5" width="20" height="2.7" rx="1.35" fill="currentColor"/>
+    <rect x="2" y="10.65" width="8.6" height="2.7" rx="1.35" fill="currentColor"/>
+    <rect x="13.4" y="10.65" width="8.6" height="2.7" rx="1.35" fill="currentColor"/>
+    <rect x="2" y="16.8" width="8.6" height="2.7" rx="1.35" fill="currentColor"/>
+    <rect x="13.4" y="16.8" width="8.6" height="2.7" rx="1.35" fill="currentColor"/>
+  </symbol>
+</svg>
 
-<!-- ============ 导航 ============ -->
-<nav class="nav" id="nav">
-  <div class="nav-brand">
-    <!-- 迷你艮卦 -->
-    <svg class="logo-mini" viewBox="0 0 64 64" fill="none" aria-hidden="true">
-      <rect width="64" height="64" fill="transparent"/>
-      <rect x="12" y="18" width="40" height="6" fill="#B24E33"/>
-      <rect x="12" y="30" width="17" height="6" fill="#EAE6DF"/>
-      <rect x="35" y="30" width="17" height="6" fill="#EAE6DF"/>
-      <rect x="12" y="42" width="17" height="6" fill="#EAE6DF"/>
-      <rect x="35" y="42" width="17" height="6" fill="#EAE6DF"/>
-    </svg>
-    <span>YCC77 · 2026</span>
-  </div>
-  <ul class="nav-links">
-    <li><a href="#about">关于</a></li>
-    <li><a href="#works">实战</a></li>
-    <li><a href="#skills">技能</a></li>
-    <li><a href="#project">壹条杠</a></li>
-    <li><a href="#links">联系</a></li>
-  </ul>
-</nav>
-
-<!-- ============ Hero ============ -->
-<header class="hero" id="hero">
-  <div class="hero-meta">
-    技术实践者 <span class="dot">·</span> 占卜传承者 <span class="dot">·</span> 邯郸
-  </div>
-  <h1 class="hero-title" id="heroTitle">杨CC</h1>
-  <p class="hero-sub">
-    五年司法鉴定经验 · 渗透测试与电子取证全栈<br>
-    <span class="accent">壹条杠数字资产分享中心</span> 创始人 · <span class="accent">TRAE Fellow</span> 邯郸社区负责人 · 邯郸AI星火荟联合发起人
-  </p>
-  <div class="hero-tags">
-    <span class="tag">SECURITY</span>
-    <span class="tag">FORENSICS</span>
-    <span class="tag">LINUX</span>
-    <span class="tag">JAVA / PYTHON / GO</span>
-    <span class="tag">八字 · 梅花易数 · 大六壬</span>
-  </div>
-  <div class="hero-scroll">
-    <span>SCROLL</span>
-    <span class="line"></span>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#top">
+      <svg class="tri" aria-hidden="true"><use href="#kan"/></svg>
+      <b>杨CC</b>
+      <span class="en">YCC · 77</span>
+    </a>
+    <nav class="nav">
+      <a href="#about">关于</a>
+      <a href="#hyphen">壹条杠</a>
+      <a href="#services">服务</a>
+      <a href="#community">社区</a>
+      <a href="#work">实战</a>
+      <a href="#faq">问答</a>
+      <a href="#contact">联系</a>
+    </nav>
+    <a class="header-cta" href="#hyphen">壹条杠 ↗</a>
   </div>
 </header>
 
-<!-- ============ 关于 ============ -->
-<section class="section" id="about">
-  <div class="section-head reveal">
-    <span class="section-num">01</span>
-    <h2 class="section-title">我是谁</h2>
-  </div>
-  <div class="about-grid">
-    <div class="about-text reveal">
-      <p>
-        2001年生，邯郸人。计算机技术深耕十余年，从基础编程到高阶网络安全，全栈开发持续不辍。
-      </p>
-      <div class="divider"></div>
-      <p>
-        司法鉴定领域五年实战经验，专职电子取证。精通 EnCase、FTK、X-Ways 等专业取证工具，擅长从海量数据中定位关键证据链，为案件侦破提供技术支撑。
-      </p>
-      <div class="divider"></div>
-      <p>
-        技术之外，深耕古典术数多年。注重「理法并重」，将八字命理、梅花易数、大六壬、风水学结合现代生活场景，探索人文与理性的平衡。
-      </p>
-    </div>
-    <ul class="about-list reveal">
-      <li>壹条杠数字资产分享中心 创始人</li>
-      <li>TRAE Fellow · Trae 邯郸社区负责人</li>
-      <li>邯郸 AI 星火荟 联合发起人</li>
-      <li>五年司法鉴定 · 电子取证实战</li>
-      <li>渗透测试 · Web / 内网 / 社会工程</li>
-      <li>八字 · 梅花易数 · 大六壬 · 风水</li>
-    </ul>
-  </div>
-</section>
+<main id="top">
 
-<!-- ============ 实战 ============ -->
-<section class="works" id="works">
-  <div class="section">
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow">
+        <svg class="tri" aria-hidden="true"><use href="#kan"/></svg>
+        技术实践者
+        <span class="sep">/</span>
+        电子取证
+        <span class="sep">·</span>
+        邯郸
+      </div>
+
+      <h1>杨<span class="cc">CC</span></h1>
+
+      <div class="hero-sub">
+        <span>电子取证</span>
+        <span>渗透测试</span>
+        <span>全栈开发</span>
+        <span>古典术数</span>
+      </div>
+
+      <p class="hero-lede">
+        2001 年生，邯郸人。多年司法鉴定与电子取证实战，做过跨境案件、红队攻防、政务系统渗透；
+        也写 <strong>Java / Python / Go</strong>，看八字与梅花易数。
+      </p>
+
+      <div class="roles">
+        <div class="role"><span>Founder</span><b><em>壹条杠数字资产分享中心</em> · 创始人</b></div>
+        <div class="role"><span>Community</span><b>TRAE Fellow · Trae 邯郸社区负责人</b></div>
+        <div class="role"><span>Community</span><b>邯郸 AI 星火荟 · 联合发起人</b></div>
+      </div>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#hyphen">进入壹条杠 ↗</a>
+        <a class="btn btn-ghost" href="#about">了解我 ↓</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div>
+        <div class="portrait">
+          <img src="assets/portrait.jpg" alt="杨CC 在水族馆玻璃前，看着水里的鱼" loading="eager">
+          <div class="portrait-mark" aria-hidden="true"><svg class="tri"><use href="#kan"/></svg></div>
+          <span class="portrait-cap">河底 · 2026</span>
+        </div>
+        <div class="portrait-meta">
+          <span>河北 · 邯郸</span>
+          <span class="ok">可接洽</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 壹条杠数字资产分享中心（醒目） ============ -->
+  <section class="band" id="hyphen">
+    <div class="band-inner">
+      <div class="band-logo" aria-hidden="true">
+        <!-- 艮卦：壹条杠的 logo -->
+        <svg class="tri"><use href="#gen"/></svg>
+      </div>
+      <div>
+        <div class="band-label">Project 01 / 壹条杠</div>
+        <h2>壹条杠 · 数字资产分享中心 <span class="free">完全免费</span></h2>
+        <p>软件、教程、源码、网安工具、设计模板。不收费、不登录、不注册，任何人都可以发布。</p>
+        <div class="band-url">hyphen.ycc77.cn</div>
+      </div>
+      <a class="band-cta" href="https://hyphen.ycc77.cn/" target="_blank" rel="noopener">进入壹条杠 ↗</a>
+    </div>
+  </section>
+
+  <!-- ============ 关于 ============ -->
+  <section class="section" id="about">
+    <div class="section-head reveal">
+      <span class="section-num">01</span>
+      <h2 class="section-title">关于</h2>
+      <p class="section-note">技术求确定，术数求取舍。<br>两边都在练。</p>
+    </div>
+
+    <div class="about-grid">
+      <h3 class="about-statement reveal">
+        我不只找证据，<br>
+        也在找每条线索<br>
+        <span class="soft">背后的秩序。</span>
+      </h3>
+
+      <div class="about-body reveal">
+        <p>
+          多年司法鉴定与电子取证实战，擅长从海量数据里定位关键证据链；
+          也做渗透测试与全栈开发。创办<strong>壹条杠数字资产分享中心</strong>。
+        </p>
+        <p>
+          家里人都算卦，偏不让我学；我就偷着学。后来发现，术数和技术其实是一回事：
+          信息不足的时候，找结构、找线索、找取舍。
+        </p>
+        <p>
+          工作经历很杂：开发、渗透、取证，计算机行业里除了硬件几乎都做过。
+          现在做壹条杠，也做 AI 星火荟，把技术、内容和社区接在一起。
+        </p>
+        <p class="confidential">
+          具体工作单位与项目保密，不展开。
+        </p>
+        <a class="more" href="#work">看实战 <span class="l"></span> →</a>
+      </div>
+    </div>
+
+    <div class="tags reveal">
+      <span class="tag">电子取证</span>
+      <span class="tag">渗透测试</span>
+      <span class="tag">红队攻防</span>
+      <span class="tag">全栈开发</span>
+      <span class="tag">Linux</span>
+      <span class="tag">电子数据鉴定</span>
+      <span class="tag">内容社区</span>
+      <span class="tag">古典术数</span>
+    </div>
+  </section>
+
+  <!-- ============ 服务与合作 ============ -->
+  <section class="section" id="services">
     <div class="section-head reveal">
       <span class="section-num">02</span>
-      <h2 class="section-title">我干过什么</h2>
+      <h2 class="section-title">服务与合作</h2>
+      <p class="section-note">以 AI 星火荟身份承接。<br>培训 / 落地 / 孵化 / 赛事 / 内容 / 开发 / 活动。</p>
     </div>
-    <ul class="works-list">
-      <li class="work-item reveal">
-        <div class="work-year">2023</div>
-        <div class="work-info">
-          <h3>跨境非法交易案件 · 核心技术成员</h3>
-          <p>涉案金额 3000 万 U（约 2.2 亿人民币）。负责提取涉案人员聊天记录、转账数据及加密文件恢复，协助警方梳理资金流向，最终顺利侦破。技术方案被警方纳入典型案例库。</p>
-          <div class="work-meta">电子取证 · 加密恢复 · 资金流向追踪</div>
-        </div>
-        <span class="work-tag">FORENSICS</span>
-      </li>
-      <li class="work-item reveal">
-        <div class="work-year">2022</div>
-        <div class="work-info">
-          <h3>企业红队攻防演练 · 极限续航</h3>
-          <p>作为红队成员参与企业内网攻防演练，通过钓鱼邮件 + 漏洞利用组合突破边界。团队仅剩本人 1 人时，成功渗透至企业核心数据库服务器。获企业特别表彰。</p>
-          <div class="work-meta">红队 · 内网渗透 · 钓鱼 + 漏洞利用</div>
-        </div>
-        <span class="work-tag">RED TEAM</span>
-      </li>
-      <li class="work-item reveal">
-        <div class="work-year">2023</div>
-        <div class="work-info">
-          <h3>政务系统渗透测试 · 高危漏洞发现</h3>
-          <p>针对某市政务服务平台进行渗透测试，成功发现 SQL 注入与权限绕过两个高危漏洞，协助开发团队完成修复，保障平台覆盖的 10 万 + 市民数据安全。</p>
-          <div class="work-meta">渗透测试 · 漏洞修复 · 政务平台</div>
-        </div>
-        <span class="work-tag">PENTEST</span>
-      </li>
-      <li class="work-item reveal">
-        <div class="work-year">2024</div>
-        <div class="work-info">
-          <h3>金融平台数据泄露应急取证</h3>
-          <p>48 小时内定位泄露源头（内部员工违规拷贝），恢复被删除的用户信息备份，协助追溯数据传播路径，避免超 50 万用户信息进一步泄露，事后为平台制定数据安全管理规范。</p>
-          <div class="work-meta">应急响应 · 数据恢复 · 安全规范制定</div>
-        </div>
-        <span class="work-tag">INCIDENT</span>
-      </li>
-    </ul>
-  </div>
-</section>
 
-<!-- ============ 技能 ============ -->
-<section class="section" id="skills">
-  <div class="section-head reveal">
-    <span class="section-num">03</span>
-    <h2 class="section-title">我靠什么吃饭</h2>
-  </div>
-  <div class="skills-grid">
-    <div class="skill-card reveal">
-      <div class="skill-num">CERT 01</div>
-      <h3>高级 Linux 工程师</h3>
-      <p>大型 Linux 服务器集群部署、运维与故障排查，独立负责千万级用户规模的服务器管理。</p>
-    </div>
-    <div class="skill-card reveal">
-      <div class="skill-num">CERT 02</div>
-      <h3>信息安全工程师（国家软考）</h3>
-      <p>国家认可中级职称，覆盖信息安全理论、网络安全防护、数据安全等领域的系统专业能力。</p>
-    </div>
-    <div class="skill-card reveal">
-      <div class="skill-num">CERT 03</div>
-      <h3>渗透测试工程师（中级）</h3>
-      <p>掌握 Web 渗透与内网渗透核心技术，独立完成中小型企业渗透测试项目。</p>
-    </div>
-    <div class="skill-card reveal">
-      <div class="skill-num">CODE</div>
-      <h3>全栈开发</h3>
-      <p>Java / Python / Go 三大语言熟练掌握，独立完成从需求分析、架构设计到上线运维的全流程开发。</p>
-      <ul>
-        <li>Java · SpringBoot</li>
-        <li>Python · FastAPI / Django</li>
-        <li>Go · Gin / Gorm</li>
-      </ul>
-    </div>
-    <div class="skill-card reveal">
-      <div class="skill-num">SECURITY</div>
-      <h3>渗透攻防</h3>
-      <p>Web 渗透、内网渗透、社会工程学测试，熟悉 OWASP Top 10，为政企客户提供渗透测试服务。</p>
-      <ul>
-        <li>OWASP Top 10</li>
-        <li>内网横向移动</li>
-        <li>社会工程学</li>
-      </ul>
-    </div>
-    <div class="skill-card reveal">
-      <div class="skill-num">DIVINATION</div>
-      <h3>古典术数传承</h3>
-      <p>深耕古典术数多年，理法并重。八字、梅花易数、大六壬、风水，结合现代生活场景提供实用参考。</p>
-      <ul>
-        <li>八字命理 · 四柱分析</li>
-        <li>梅花易数 · 快速起卦</li>
-        <li>大六壬 · 高阶术数</li>
-        <li>阳宅风水 · 布局优化</li>
-      </ul>
-    </div>
-  </div>
-</section>
+    <p class="services-lede reveal">
+      以 <strong>AI 星火荟</strong> 身份对外合作，面向政府、企业、院校和个人，
+      做 AI 培训、落地、创客孵化、赛事认证、内容与开发。具体方案按需求定制。
+    </p>
 
-<!-- ============ 壹条杠 ============ -->
-<section class="project" id="project">
-  <div class="project-inner reveal">
-    <!-- 壹条杠艮卦 logo -->
-    <svg class="project-logo" viewBox="0 0 64 64" fill="none" aria-hidden="true">
-      <rect width="64" height="64" fill="transparent"/>
-      <rect x="12" y="18" width="40" height="6" fill="#B24E33"/>
-      <rect x="12" y="30" width="17" height="6" fill="#EAE6DF"/>
-      <rect x="35" y="30" width="17" height="6" fill="#EAE6DF"/>
-      <rect x="12" y="42" width="17" height="6" fill="#EAE6DF"/>
-      <rect x="35" y="42" width="17" height="6" fill="#EAE6DF"/>
-    </svg>
-    <div class="project-info">
-      <h3>壹条杠 · 数字资产分享中心</h3>
-      <p>免费分享 1000+ 份数字资源。软件、教程、源码、网安工具、游戏、影音、设计模板。任何人可投稿，审核通过即上架。</p>
-      <div class="project-meta">hyphen.ycc77.cn</div>
-    </div>
-    <a class="project-cta" href="https://hyphen.ycc77.cn/" target="_blank" rel="noopener">Visit →</a>
-  </div>
-</section>
+    <div class="service-grid">
+      <div class="service-card reveal">
+        <div class="service-head"><span class="service-num">01</span><h3>AI 职业技能培训</h3></div>
+        <p>面向政企、企业岗位、技术人和创作者。</p>
+        <ul>
+          <li>政企公职：政务 AI 提效、公文材料、数据分析、办公智能体</li>
+          <li>企业内训：行政、HR、销售、设计等岗位 AI 流程</li>
+          <li>技术专项：Trae AI 编程、Linux、信息安全、渗透测试入门</li>
+          <li>创作者与陪跑：AIGC 视频、数字影像、提示词实战；个人/团体陪跑</li>
+        </ul>
+      </div>
 
-<!-- ============ 联系 ============ -->
-<section class="section" id="links">
-  <div class="section-head reveal">
-    <span class="section-num">04</span>
-    <h2 class="section-title">联系我</h2>
-  </div>
-  <div class="links-grid">
-    <!-- B站 -->
-    <a class="link-item reveal" href="https://space.bilibili.com/500076166" target="_blank" rel="noopener">
-      <div class="link-icon">
-        <!-- B站 logo 简化版 -->
-        <svg width="32" height="32" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true">
-          <path d="M12 18h24a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H12a2 2 0 0 1-2-2V20a2 2 0 0 1 2-2zm2 4v12h4V22h-4zm16 0v12h4V22h-4zM18 10l4 4h4l4-4 2-2-6 6h-4l-6-6 2 2z"/>
-        </svg>
+      <div class="service-card reveal">
+        <div class="service-head"><span class="service-num">02</span><h3>企业与院校 AI 落地</h3></div>
+        <p>从诊断到交付，把 AI 接进真实流程。</p>
+        <ul>
+          <li>单位诊断、流程改造、提示词库、企业知识库、轻量智能体</li>
+          <li>院校 AI 社团、校本课程、实训基地、学生科创活动</li>
+          <li>传媒/事业单位 GEO 内容运维、内容审核、品牌 AI 内容体系</li>
+          <li>批量文案、短视频脚本、配图、宣传片代交付</li>
+        </ul>
       </div>
-      <div class="link-info">
-        <h4>B站 · 疯狂的杨CC</h4>
-        <div class="link-url">space.bilibili.com/500076166</div>
-      </div>
-      <span class="link-arrow">→</span>
-    </a>
-    <!-- 壹条杠 -->
-    <a class="link-item reveal" href="https://hyphen.ycc77.cn/" target="_blank" rel="noopener">
-      <div class="link-icon">
-        <!-- 迷你艮卦 -->
-        <svg width="32" height="32" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true">
-          <rect x="12" y="18" width="40" height="6"/>
-          <rect x="12" y="30" width="17" height="6"/>
-          <rect x="35" y="30" width="17" height="6"/>
-          <rect x="12" y="42" width="17" height="6"/>
-          <rect x="35" y="42" width="17" height="6"/>
-        </svg>
-      </div>
-      <div class="link-info">
-        <h4>壹条杠 · 数字资产分享中心</h4>
-        <div class="link-url">hyphen.ycc77.cn</div>
-      </div>
-      <span class="link-arrow">→</span>
-    </a>
-    <!-- GitHub -->
-    <a class="link-item reveal" href="https://github.com/ycc77cn" target="_blank" rel="noopener">
-      <div class="link-icon">
-        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/>
-        </svg>
-      </div>
-      <div class="link-info">
-        <h4>GitHub · ycc77cn</h4>
-        <div class="link-url">github.com/ycc77cn</div>
-      </div>
-      <span class="link-arrow">→</span>
-    </a>
-    <!-- 朝阳云合作伙伴 -->
-    <a class="link-item reveal" href="https://cdse888.cn/" target="_blank" rel="noopener">
-      <div class="link-icon" style="font-family:var(--mono);font-size:13px;font-weight:700;letter-spacing:.04em">CY</div>
-      <div class="link-info">
-        <h4>朝阳云 · 站点服务商</h4>
-        <div class="link-url">cdse888.cn</div>
-      </div>
-      <span class="link-arrow">→</span>
-    </a>
-  </div>
-</section>
 
-<!-- ============ Footer ============ -->
-<footer class="footer">
-  <div class="footer-top">
-    <div class="footer-brand">YCC77</div>
-    <div class="footer-beian">
-      <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">冀ICP备2026001000号</a>
+      <div class="service-card reveal">
+        <div class="service-head"><span class="service-num">03</span><h3>OPC 创客孵化</h3></div>
+        <p>面向一人公司、自由职业和轻创业。</p>
+        <ul>
+          <li>个人 OPC 陪跑：定位、接单赛道、工具链、合规、复盘</li>
+          <li>大学生轻创业项目推荐与资源对接</li>
+          <li>创客社区代运营、活跃度、算力与工具、供需撮合</li>
+          <li>个体户合规、政策申报、WorkBuddy 等智能体落地、路演对接</li>
+        </ul>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-head"><span class="service-num">04</span><h3>赛事与认证</h3></div>
+        <p>赛事组织、白名单赛事配套与证书培训。</p>
+        <ul>
+          <li>本地 AI 科创赛事、创作者大赛、应用创新赛</li>
+          <li>白名单赛事：教育部第 45 项“全国青少年人工智能辅助生成数字艺术”等邯郸赛区集训、备赛、评审</li>
+          <li>证书配套：AI 应用、人工智能训练师、GEO 优化、信息安全；以官方授权为准</li>
+          <li>双创大赛、科创节、AI 夏令营、研学、青少年 AI 作品展</li>
+        </ul>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-head"><span class="service-num">05</span><h3>AIGC 内容与创作者</h3></div>
+        <p>内容交付与创作者 IP 孵化。</p>
+        <ul>
+          <li>AIGC 短片、数字影像、宣传物料、短视频批量定制</li>
+          <li>AI 创作者工坊、共创项目、创作者 IP 陪跑、作品发行</li>
+          <li>AI 电影共创社沙龙与联合创作</li>
+        </ul>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-head"><span class="service-num">06</span><h3>技术、安全与开发</h3></div>
+        <p>安全服务与数字化交付。</p>
+        <ul>
+          <li>信息安全、渗透测试、安全风险评估、数据安全科普</li>
+          <li>小程序：模板/半定制/全定制；报名、商城、会员、知识库、RAG 对话</li>
+          <li>年度运维、版本迭代、后台与数据报表</li>
+          <li>联合活动与生态合作</li>
+        </ul>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-head"><span class="service-num">07</span><h3>活动沙龙与会展</h3></div>
+        <p>从策划到现场运营。</p>
+        <ul>
+          <li>政企 AI 专场、创客峰会、技能大赛、行业沙龙、企业开放日</li>
+          <li>会议/论坛/路演/成果展：场地、讲师、现场运营、宣传</li>
+          <li>厂商发布/体验会、联合品牌活动</li>
+          <li>赞助与合作对接</li>
+        </ul>
+      </div>
     </div>
+
+    <div class="services-note reveal">
+      合作以 AI 星火荟名义对接；具体方案与排期按需求定制。
+    </div>
+  </section>
+
+  <!-- ============ 社区与伙伴 ============ -->
+  <section class="section" id="community">
+    <div class="section-head reveal">
+      <span class="section-num">03</span>
+      <h2 class="section-title">社区与伙伴</h2>
+      <p class="section-note">以 AI 星火荟为主。<br>院校/电视台等不是个人业绩。</p>
+    </div>
+
+    <div class="community-grid">
+      <div class="community-block reveal">
+        <h3>个人身份</h3>
+        <ul>
+          <li>TRAE Fellow · Trae 邯郸社区负责人</li>
+          <li>邯郸 AI 星火荟 · 联合发起人</li>
+        </ul>
+        <p>个人参与的社区角色；对外合作以 AI 星火荟名义对接。</p>
+      </div>
+      <div class="community-block reveal">
+        <h3>AI 星火荟 · 合作与生态</h3>
+        <ul>
+          <li>邯郸传媒中心（邯郸电视台）</li>
+          <li>OPC 社区</li>
+          <li>河北工程、邯大等本地院校</li>
+        </ul>
+        <p>以上为 AI 星火荟的社区与生态合作，不是杨CC 个人业绩。具体项目因保密不展开。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 实战 ============ -->
+  <section class="section" id="work">
+    <div class="section-head reveal">
+      <span class="section-num">04</span>
+      <h2 class="section-title">实战</h2>
+      <p class="section-note">能公开的部分。<br>细节不展开。</p>
+    </div>
+
+    <div class="work-list">
+      <div class="work-row reveal">
+        <span class="work-year">2023</span>
+        <div>
+          <div class="work-title">跨境非法交易案件 · 核心技术成员</div>
+          <p class="work-desc">涉案 3000 万 U。负责聊天记录提取、转账数据还原、加密文件恢复，协助梳理资金流向。</p>
+        </div>
+        <span class="work-tag">电子取证</span>
+      </div>
+      <div class="work-row reveal">
+        <span class="work-year">2022</span>
+        <div>
+          <div class="work-title">企业红队攻防演练 · 极限续航</div>
+          <p class="work-desc">钓鱼邮件 + 漏洞利用组合突破边界；团队仅剩一人时，渗透至企业核心数据库服务器。</p>
+        </div>
+        <span class="work-tag">红队</span>
+      </div>
+      <div class="work-row reveal">
+        <span class="work-year">2023</span>
+        <div>
+          <div class="work-title">政务系统渗透测试 · 高危漏洞发现</div>
+          <p class="work-desc">发现 SQL 注入与权限绕过两个高危漏洞，协助完成修复，保障平台覆盖的市民数据安全。</p>
+        </div>
+        <span class="work-tag">渗透测试</span>
+      </div>
+      <div class="work-row reveal">
+        <span class="work-year">2024</span>
+        <div>
+          <div class="work-title">金融平台数据泄露应急取证</div>
+          <p class="work-desc">48 小时内定位泄露源头，恢复被删除的备份，协助追溯传播路径，避免影响进一步扩大。</p>
+        </div>
+        <span class="work-tag">应急响应</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 能力 ============ -->
+  <section class="section" id="skills">
+    <div class="section-head reveal">
+      <span class="section-num">05</span>
+      <h2 class="section-title">能力</h2>
+      <p class="section-note">不是技能树，是吃饭的家伙。<br>能用，能落地。</p>
+    </div>
+
+    <div class="skill-grid">
+      <div class="skill-card reveal">
+        <div class="skill-num">01 / FORENSICS</div>
+        <h3>电子取证</h3>
+        <p>从海量数据里定位关键证据链，处理加密、删除与损坏的数据。</p>
+        <ul>
+          <li>EnCase / FTK / X-Ways</li>
+          <li>聊天记录与转账数据还原</li>
+          <li>加密文件恢复</li>
+        </ul>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-num">02 / OFFENSE</div>
+        <h3>渗透攻防</h3>
+        <p>Web、内网与社会工程，逐层验证边界，给出可复现的修复建议。</p>
+        <ul>
+          <li>OWASP Top 10</li>
+          <li>内网横向移动</li>
+          <li>红队演练 / 漏洞验证</li>
+        </ul>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-num">03 / ENGINEERING</div>
+        <h3>全栈开发</h3>
+        <p>Java / Python / Go，从需求、架构到上线运维，独立完成。</p>
+        <ul>
+          <li>Java · SpringBoot</li>
+          <li>Python · FastAPI / Django</li>
+          <li>Go · Gin / Gorm</li>
+        </ul>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-num">04 / SYSTEMS</div>
+        <h3>系统与运维</h3>
+        <p>大型 Linux 集群的部署、运维与故障排查。</p>
+        <ul>
+          <li>服务器集群部署</li>
+          <li>故障排查与性能调优</li>
+          <li>自动化运维</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cert-strip reveal">
+      <div class="cert"><span>Cert 01</span><b>高级 Linux 工程师</b></div>
+      <div class="cert"><span>Cert 02</span><b>信息安全工程师（软考中级）</b></div>
+      <div class="cert"><span>Cert 03</span><b>渗透测试工程师（中级）</b></div>
+    </div>
+  </section>
+
+  <!-- ============ 术数 ============ -->
+  <section class="divination" id="divination">
+    <div class="section">
+      <div class="section-head reveal">
+        <span class="section-num">06</span>
+        <h2 class="section-title">术数</h2>
+        <p class="section-note">不搞玄幻，只谈理法。<br>把它当成另一种建模方式。</p>
+      </div>
+
+      <div class="div-grid">
+        <div class="div-item reveal">
+          <h3>八字 · 四柱分析</h3>
+          <p>结构、节律与取舍。</p>
+        </div>
+        <div class="div-item reveal">
+          <h3>梅花易数 · 快速起卦</h3>
+          <p>当下之事，取象比类。</p>
+        </div>
+        <div class="div-item reveal">
+          <h3>大六壬 · 高阶术数</h3>
+          <p>复杂局势的推演。</p>
+        </div>
+        <div class="div-item reveal">
+          <h3>阳宅风水 · 布局优化</h3>
+          <p>空间与人的关系。</p>
+        </div>
+      </div>
+      <div class="div-note">理法并重 · 古今相参</div>
+    </div>
+  </section>
+
+  <!-- ============ 常见问题 ============ -->
+  <section class="section" id="faq">
+    <div class="section-head reveal">
+      <span class="section-num">07</span>
+      <h2 class="section-title">常见问题</h2>
+      <p class="section-note">关于我、壹条杠、AI 星火荟。<br>合作前先看这里。</p>
+    </div>
+
+    <div class="faq-grid">
+      <div class="faq-item reveal">
+        <h3>杨CC是谁？</h3>
+        <p>杨CC，2001 年生，河北邯郸人，技术实践者。做电子取证、渗透测试与全栈开发；壹条杠数字资产分享中心创始人；TRAE Fellow、Trae 邯郸社区负责人、邯郸 AI 星火荟联合发起人。</p>
+      </div>
+      <div class="faq-item reveal">
+        <h3>壹条杠是什么？收费吗？</h3>
+        <p>壹条杠数字资产分享中心，分享软件、教程、源码、网安工具、设计模板等数字资源。完全免费，不收费、不登录、不注册；任何人都可以发布。</p>
+      </div>
+      <div class="faq-item reveal">
+        <h3>AI 星火荟是什么？</h3>
+        <p>邯郸本地 AI 社区，做培训、落地、创客孵化和活动。我是联合发起人，对外合作也以 AI 星火荟身份对接。</p>
+      </div>
+      <div class="faq-item reveal">
+        <h3>你能接哪些合作？</h3>
+        <p>AI 职业技能培训、企业与院校 AI 落地、OPC 创客孵化、赛事与认证、AIGC 内容、信息安全与开发、活动沙龙与会展。</p>
+      </div>
+      <div class="faq-item reveal">
+        <h3>AI 培训面向谁？讲什么？</h3>
+        <p>政企公职、企业岗位内训、技术专项、创作者和个人/团体陪跑。内容包括政务 AI 提效、公文材料、数据分析、办公智能体、Trae AI 编程、Linux、信息安全、渗透测试入门、AIGC 视频与提示词实战等。</p>
+      </div>
+      <div class="faq-item reveal">
+        <h3>服务过哪些单位？</h3>
+        <p>这些是 AI 星火荟的合作与生态，不是杨CC 个人业绩。包括邯郸传媒中心（邯郸电视台）、OPC 社区、河北工程、邯大等本地院校。具体项目因保密不展开。</p>
+      </div>
+      <div class="faq-item reveal">
+        <h3>取证 / 渗透能做什么？</h3>
+        <p>电子数据取证、证据链还原、加密与删除数据恢复；Web/内网渗透、红队演练、安全风险评估、数据安全科普。可公开的案例在「实战」里。</p>
+      </div>
+      <div class="faq-item reveal">
+        <h3>术数是什么？你怎么看？</h3>
+        <p>八字、梅花易数、大六壬、阳宅风水。理法并重，不搞玄幻；对我来说，它是另一种理解结构、节律和取舍的方式。</p>
+      </div>
+      <div class="faq-item reveal">
+        <h3>怎么联系？</h3>
+        <p>邮箱 1041041042@qq.com。也可以在 B站、GitHub 找到我；合作请注明来意（培训 / 落地 / 赛事 / 开发 / 内容）。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 联系 ============ -->
+  <section class="contact" id="contact">
+    <div class="contact-label reveal">08 / Contact</div>
+    <h2 class="reveal">聊聊<span class="accent">？</span></h2>
+    <a class="contact-mail reveal" href="mailto:1041041042@qq.com">1041041042@qq.com</a>
+
+    <div class="contact-links reveal">
+      <a href="https://space.bilibili.com/500076166" target="_blank" rel="noopener"><i>↗</i> B站 · 疯狂的杨CC</a>
+      <a href="https://github.com/ycc77cn" target="_blank" rel="noopener"><i>↗</i> GitHub</a>
+      <a href="https://hyphen.ycc77.cn/" target="_blank" rel="noopener"><i>↗</i> 壹条杠数字资产分享中心</a>
+      <a href="https://cdse888.cn/" target="_blank" rel="noopener"><i>↗</i> 朝阳云</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <span><svg class="tri" aria-hidden="true"><use href="#kan"/></svg>YCC77 · 2026</span>
+    <span>冀ICP备2026001000号</span>
   </div>
-  <div class="footer-bottom">YCC77.CN · ALL RIGHTS RESERVED</div>
 </footer>
 
-<!-- ============ 模块化 JS ============ -->
+<noscript><style>.reveal{opacity:1 !important;transform:none !important}</style></noscript>
 <script>
-/* ======================================================================
-   模块 1：GSAP 初始化 + 艮卦背景淡入
-   依赖：gsap.min.js, ScrollTrigger.min.js（defer 加载）
-   ====================================================================== */
 (function(){
-  // 如果 GSAP 还没加载好，等一下
-  function waitGSAP(){
-    if(typeof gsap === 'undefined'){ setTimeout(waitGSAP, 50); return; }
-    initAnimations();
+  var els = document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){
+    els.forEach(function(el){ el.classList.add('in'); });
+    return;
   }
-  document.addEventListener('DOMContentLoaded', waitGSAP);
-
-  function initAnimations(){
-    // 能力探测：reduced-motion 全局标记
-    const RM = matchMedia('(prefers-reduced-motion:reduce)').matches;
-    gsap.registerPlugin(ScrollTrigger);
-
-    /* ---- 导航滚动时添加背景 ---- */
-    const nav = document.getElementById('nav');
-    ScrollTrigger.create({
-      start: 20,
-      onUpdate: (self) => {
-        if(self.progress > 0 || self.start > 0){ nav.classList.add('scrolled'); }
-        else{ nav.classList.remove('scrolled'); }
-      }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
     });
-    // 简化：用 scroll 事件兜底
-    window.addEventListener('scroll', () => {
-      nav.classList.toggle('scrolled', window.scrollY > 20);
-    }, {passive:true});
-
-    if(RM){
-      // reduced-motion：艮卦直接可见，所有 reveal 都跳过
-      gsap.set('.bg-gen', {opacity:0.12});
-      gsap.set('.reveal, .reveal-x, .reveal-scale', {opacity:1, y:0, x:0, scale:1});
-      return;
-    }
-
-    /* ---- 艮卦背景淡入（全页滚动联动） ---- */
-    gsap.to('.bg-gen', {
-      opacity: 0.12,
-      scrollTrigger: {
-        trigger: '#hero',
-        start: 'top top',
-        end: 'bottom top',
-        scrub: 1
-      }
-    });
-
-    /* ---- Hero 标题逐字滑入 ---- */
-    const title = document.getElementById('heroTitle');
-    if(title){
-      // 把每个字符包一层 span.char
-      const chars = title.textContent.split('').map(c =>
-        `<span class="char">${c === ' ' ? '&nbsp;' : c}</span>`
-      ).join('');
-      title.innerHTML = chars;
-
-      gsap.from('#heroTitle .char', {
-        x: -40,
-        opacity: 0,
-        stagger: 0.04,
-        duration: 0.8,
-        ease: 'power3.out'
-      });
-    }
-
-    /* ---- Hero 副标题和标签 ---- */
-    gsap.from('.hero-sub', { opacity:0, y:24, delay:0.8, duration:0.8, ease:'power2.out' });
-    gsap.from('.hero-tags', { opacity:0, y:24, delay:1.0, duration:0.6, ease:'power2.out' });
-    gsap.from('.hero-meta', { opacity:0, delay:0.2, duration:0.6 });
-
-    /* ---- 通用 reveal：滚动触发 stagger ---- */
-    const reveals = document.querySelectorAll('.reveal');
-    reveals.forEach((el, i) => {
-      gsap.from(el, {
-        opacity: 0,
-        y: 32,
-        duration: 0.9,
-        ease: 'power2.out',
-        scrollTrigger: {
-          trigger: el,
-          start: 'top 88%',
-          toggleActions: 'play none none reverse'
-        }
-      });
-    });
-
-    /* ---- x 轴 reveal ---- */
-    const revealsX = document.querySelectorAll('.reveal-x');
-    revealsX.forEach(el => {
-      gsap.from(el, {
-        opacity: 0,
-        x: -32,
-        duration: 0.9,
-        ease: 'power2.out',
-        scrollTrigger: {
-          trigger: el,
-          start: 'top 88%',
-          toggleActions: 'play none none reverse'
-        }
-      });
-    });
-
-    /* ---- scale reveal ---- */
-    const revealsScale = document.querySelectorAll('.reveal-scale');
-    revealsScale.forEach(el => {
-      gsap.from(el, {
-        opacity: 0,
-        scale: 0.96,
-        duration: 0.9,
-        ease: 'power2.out',
-        scrollTrigger: {
-          trigger: el,
-          start: 'top 90%',
-          toggleActions: 'play none none reverse'
-        }
-      });
-    });
-  }
-})();
-
-/* ======================================================================
-   模块 2：锚点平滑滚动 + offset 修正（固定导航栏高度）
-   无依赖：原生 JS
-   ====================================================================== */
-(function(){
-  const NAV_H = 64; // 导航栏高度近似值
-  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function(e){
-      const target = document.querySelector(this.getAttribute('href'));
-      if(!target) return;
-      e.preventDefault();
-      const top = target.getBoundingClientRect().top + window.scrollY - NAV_H;
-      window.scrollTo({ top, behavior:'smooth' });
-    });
-  });
+  }, {threshold:.12, rootMargin:'0px 0px -5% 0px'});
+  els.forEach(function(el){ io.observe(el); });
 })();
 </script>
 
