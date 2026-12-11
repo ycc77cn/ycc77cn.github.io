@@ -1,0 +1,874 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- SEO Base -->
+<title>杨CC · 技术实践者 · 壹条杠创始人</title>
+<meta name="description" content="杨CC，壹条杠数字资产分享中心创始人、TRAE Fellow、邯郸AI星火荟联合发起人。五年司法鉴定经验，渗透测试与电子取证。">
+<meta name="theme-color" content="#0d0c0a">
+<link rel="canonical" href="https://ycc77.cn/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="杨CC">
+<meta property="og:title" content="杨CC · 技术实践者 · 壹条杠创始人">
+<meta property="og:description" content="技术实践者。渗透测试、电子取证、占卜。壹条杠创始人。">
+<meta property="og:url" content="https://ycc77.cn/">
+<meta property="og:image" content="https://ycc77.cn/favicon.svg">
+<meta property="profile:first_name" content="CC">
+<meta property="profile:username" content="ycc77cn">
+
+<!-- JSON-LD Person structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "杨CC",
+  "url": "https://ycc77.cn",
+  "sameAs": [
+    "https://github.com/ycc77cn",
+    "https://space.bilibili.com/500076166"
+  ]
+}
+</script>
+
+<!-- Favicon：艮卦 -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230d0c0a'/%3E%3Crect x='12' y='18' width='40' height='6' fill='%23B24E33'/%3E%3Crect x='12' y='30' width='17' height='6' fill='%23F2EDE3'/%3E%3Crect x='35' y='30' width='17' height='6' fill='%23F2EDE3'/%3E%3Crect x='12' y='42' width='17' height='6' fill='%23F2EDE3'/%3E%3Crect x='35' y='42' width='17' height='6' fill='%23F2EDE3'/%3E%3C/svg%3E">
+
+<!-- GSAP CDN -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+
+<style>
+/* ============================================================
+   finesse · register=brand · A=tinted-black+brick-red · B=900/300
+   C=stagger-list · D=GSAP-ScrollTrigger · E=刻铭极客
+   SOUL=7 SPECTACLE=5 DENSITY=4
+   ============================================================ */
+
+/* ========== 1. 基础变量 ========== */
+:root{
+  /* 背景层：近黑 tint 向 accent 偏一点，避免纯 #000 */
+  --bg-base:#0d0c0a;
+  --bg-tint:#121010;
+  --bg-deep:#080706;
+  /* 文字层：tint 向 accent 偏一点，避免纯 #fff */
+  --ink-1:#EAE6DF;       /* 主文字 */
+  --ink-2:#B8B1A4;       /* 次文字 */
+  --ink-3:#6B665D;       /* 标签/弱文字 */
+  --ink-4:#3D3933;       /* 分割线 */
+  /* accent：壹条杠品牌砖红，全站唯一 */
+  --accent:#B24E33;
+  --accent-soft:rgba(178,78,51,.12);
+  --accent-hot:#D66242;
+  /* 边框：translucent */
+  --hairline:rgba(234,230,223,.08);
+  --hairline-strong:rgba(234,230,223,.16);
+  /* 字体 */
+  --sans:'Space Grotesk',system-ui,-apple-system,sans-serif;
+  --serif:'Noto Serif SC','Source Han Serif SC',serif;
+  --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
+}
+
+/* ========== 2. 全局 reset ========== */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  scroll-behavior:smooth;
+}
+html,body{background:var(--bg-base);color:var(--ink-1);font-family:var(--sans);font-weight:400;line-height:1.6;overflow-x:clip}
+a{color:inherit;text-decoration:none;transition:color .18s ease}
+a:hover{color:var(--accent)}
+
+/* ========== 3. Substrate 层 ========== */
+
+/* 3.1 SVG 颗粒噪点层：全屏固定，static，kill flat vector slop */
+.grain{
+  position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.035;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.9 0 0 0 0 0.85 0 0 0 0 0.8 0 0 0 0.5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-repeat:repeat;background-size:240px 240px;
+}
+
+/* 3.2 暗角 vignette：radial gradient，集中视觉焦点 */
+.vignette{
+  position:fixed;inset:0;pointer-events:none;z-index:2;
+  background:radial-gradient(ellipse at 50% 0%,transparent 40%,var(--bg-deep) 100%);
+}
+
+/* 3.3 艮卦背景：超大、低 opacity、压在最底层 */
+.bg-gen{
+  position:fixed;inset:0;z-index:0;pointer-events:none;
+  display:flex;align-items:center;justify-content:center;
+  opacity:0;  /* 初始 0，由 GSAP 淡入 */
+}
+.bg-gen svg{
+  width:min(90vw,1200px);height:auto;
+  filter:grayscale(100%) brightness(0.35);
+}
+
+/* ========== 4. 导航 ========== */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:20px 36px;
+  transition:background .3s ease,backdrop-filter .3s ease;
+}
+.nav.scrolled{background:rgba(13,12,10,.85);backdrop-filter:blur(12px)}
+.nav-brand{
+  display:flex;align-items:center;gap:10px;
+  font-family:var(--mono);font-size:12px;color:var(--ink-3);
+  letter-spacing:.12em;text-transform:uppercase;
+}
+.nav-brand .logo-mini{width:20px;height:20px}
+.nav-links{display:flex;gap:28px;list-style:none}
+.nav-links a{
+  font-size:13px;color:var(--ink-2);font-weight:400;
+  position:relative;padding:4px 0;
+}
+.nav-links a::after{
+  content:"";position:absolute;left:0;right:0;bottom:-2px;
+  height:1px;background:var(--accent);
+  transform:scaleX(0);transform-origin:right;transition:transform .25s ease;
+}
+.nav-links a:hover{color:var(--ink-1)}
+.nav-links a:hover::after{transform:scaleX(1);transform-origin:left}
+
+/* ========== 5. Hero ========== */
+.hero{
+  position:relative;z-index:10;
+  min-height:100vh;
+  display:flex;flex-direction:column;justify-content:center;
+  padding:0 36px;max-width:1200px;margin:0 auto;
+}
+.hero-meta{
+  font-family:var(--mono);font-size:11px;color:var(--ink-3);
+  letter-spacing:.18em;text-transform:uppercase;margin-bottom:28px;
+}
+.hero-meta .dot{color:var(--accent)}
+.hero-title{
+  font-family:var(--serif);
+  font-size:clamp(56px,14vw,180px);
+  font-weight:900;line-height:.88;
+  letter-spacing:-.04em;
+  color:var(--ink-1);
+}
+.hero-title .char{display:inline-block}
+.hero-sub{
+  margin-top:28px;max-width:640px;
+  font-size:clamp(15px,2vw,20px);
+  color:var(--ink-2);line-height:1.7;
+  font-weight:300;
+}
+.hero-sub .accent{color:var(--accent)}
+.hero-tags{
+  margin-top:40px;display:flex;flex-wrap:wrap;gap:10px;
+}
+.tag{
+  font-family:var(--mono);font-size:11px;color:var(--ink-2);
+  padding:6px 14px;border:1px solid var(--hairline);border-radius:2px;
+  letter-spacing:.06em;
+  transition:border-color .18s ease,color .18s ease;
+}
+.tag:hover{border-color:var(--accent);color:var(--accent)}
+.hero-scroll{
+  position:absolute;bottom:36px;left:50%;transform:translateX(-50%);
+  font-family:var(--mono);font-size:11px;color:var(--ink-3);
+  letter-spacing:.18em;text-transform:uppercase;
+  display:flex;align-items:center;gap:8px;
+}
+.hero-scroll .line{
+  width:40px;height:1px;background:var(--ink-3);
+  animation:scrollLine 2.5s ease-in-out infinite;
+  transform-origin:left;
+}
+@keyframes scrollLine{
+  0%,100%{transform:scaleX(.2)}
+  50%{transform:scaleX(1)}
+}
+
+/* ========== 6. Section 通用 ========== */
+.section{
+  position:relative;z-index:10;
+  max-width:1200px;margin:0 auto;
+  padding:120px 36px;
+}
+.section-head{
+  display:flex;align-items:baseline;gap:16px;margin-bottom:56px;
+}
+.section-num{
+  font-family:var(--mono);font-size:13px;color:var(--accent);
+  letter-spacing:.14em;font-weight:700;
+}
+.section-title{
+  font-family:var(--serif);font-size:clamp(28px,4vw,44px);
+  font-weight:700;letter-spacing:-.02em;line-height:1.1;
+  color:var(--ink-1);
+}
+
+/* ========== 7. About ========== */
+.about-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:80px;
+}
+.about-text{font-size:16px;color:var(--ink-2);line-height:1.8;font-weight:300}
+.about-text p{margin-bottom:18px}
+.about-text strong{color:var(--ink-1);font-weight:500}
+.about-text .divider{
+  width:40px;height:1px;background:var(--accent);
+  margin:24px 0;
+}
+.about-list{list-style:none}
+.about-list li{
+  font-size:14px;color:var(--ink-2);padding:10px 0;
+  border-bottom:1px solid var(--hairline);
+  display:flex;align-items:center;gap:12px;
+}
+.about-list li::before{
+  content:"";width:5px;height:5px;border-radius:50%;
+  background:var(--accent);flex-shrink:0;
+}
+
+/* ========== 8. Works ========== */
+.works{
+  background:var(--bg-tint);
+  margin-top:0;
+}
+.works .section{padding:120px 36px}
+.works-list{list-style:none;display:flex;flex-direction:column}
+.work-item{
+  display:grid;grid-template-columns:80px 1fr auto;gap:32px;align-items:center;
+  padding:28px 0;border-bottom:1px solid var(--hairline);
+  transition:background .18s ease;
+}
+.work-item:first-child{border-top:1px solid var(--hairline)}
+.work-item:hover{background:rgba(178,78,51,.03)}
+.work-year{
+  font-family:var(--mono);font-size:13px;color:var(--ink-3);
+  font-weight:700;letter-spacing:.04em;
+}
+.work-info h3{
+  font-family:var(--serif);font-size:20px;font-weight:500;
+  color:var(--ink-1);margin-bottom:6px;
+}
+.work-info p{
+  font-size:14px;color:var(--ink-2);line-height:1.6;font-weight:300;
+}
+.work-info .work-meta{
+  margin-top:10px;font-family:var(--mono);font-size:11px;
+  color:var(--ink-3);letter-spacing:.06em;
+}
+.work-tag{
+  font-family:var(--mono);font-size:11px;padding:4px 10px;
+  border:1px solid var(--hairline);border-radius:2px;
+  color:var(--ink-3);letter-spacing:.04em;
+}
+
+/* ========== 9. Skills ========== */
+.skills-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:24px;
+}
+.skill-card{
+  padding:28px;border:1px solid var(--hairline);border-radius:0;
+  transition:border-color .22s ease,transform .22s ease;
+  position:relative;overflow:hidden;
+}
+.skill-card::before{
+  content:"";position:absolute;top:0;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,var(--accent),transparent);
+  opacity:0;transition:opacity .22s ease;
+}
+.skill-card:hover{border-color:var(--hairline-strong);transform:translateY(-2px)}
+.skill-card:hover::before{opacity:1}
+.skill-card .skill-num{
+  font-family:var(--mono);font-size:11px;color:var(--accent);
+  letter-spacing:.12em;margin-bottom:14px;
+}
+.skill-card h3{
+  font-family:var(--serif);font-size:16px;font-weight:500;
+  color:var(--ink-1);margin-bottom:10px;
+}
+.skill-card p{
+  font-size:13px;color:var(--ink-2);line-height:1.6;font-weight:300;
+}
+.skill-card ul{
+  list-style:none;margin-top:14px;padding-top:14px;
+  border-top:1px solid var(--hairline);
+}
+.skill-card ul li{
+  font-size:12px;color:var(--ink-3);font-family:var(--mono);
+  padding:3px 0;letter-spacing:.02em;
+}
+
+/* ========== 10. Project ========== */
+.project{
+  background:var(--bg-tint);
+  padding:80px 36px;margin-top:0;
+}
+.project-inner{
+  max-width:1200px;margin:0 auto;
+  padding:60px;border:1px solid var(--hairline);
+  display:grid;grid-template-columns:auto 1fr auto;gap:60px;align-items:center;
+  transition:border-color .22s ease;
+}
+.project-inner:hover{border-color:var(--hairline-strong)}
+.project-logo{width:80px;height:80px}
+.project-info h3{
+  font-family:var(--serif);font-size:clamp(22px,3vw,32px);font-weight:500;
+  color:var(--ink-1);margin-bottom:8px;letter-spacing:-.01em;
+}
+.project-info p{
+  font-size:15px;color:var(--ink-2);line-height:1.7;font-weight:300;
+  margin-bottom:14px;
+}
+.project-info .project-meta{
+  font-family:var(--mono);font-size:11px;color:var(--ink-3);
+  letter-spacing:.08em;text-transform:uppercase;
+}
+.project-cta{
+  font-family:var(--mono);font-size:12px;padding:14px 28px;
+  border:1px solid var(--accent);border-radius:2px;
+  color:var(--accent);letter-spacing:.08em;text-transform:uppercase;
+  white-space:nowrap;
+  transition:background .22s ease,color .22s ease;
+}
+.project-cta:hover{background:var(--accent);color:var(--bg-base)}
+
+/* ========== 11. Links ========== */
+.links-grid{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:16px;
+}
+.link-item{
+  display:flex;align-items:center;gap:16px;
+  padding:22px;border:1px solid var(--hairline);
+  transition:border-color .22s ease,background .22s ease;
+}
+.link-item:hover{border-color:var(--hairline-strong);background:rgba(178,78,51,.03)}
+.link-icon{
+  width:36px;height:36px;flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;
+  color:var(--ink-3);
+}
+.link-info h4{
+  font-size:14px;color:var(--ink-1);font-weight:500;margin-bottom:2px;
+}
+.link-info .link-url{
+  font-family:var(--mono);font-size:11px;color:var(--ink-3);letter-spacing:.04em;
+}
+.link-arrow{
+  margin-left:auto;color:var(--ink-3);font-size:18px;
+  transition:transform .22s ease,color .22s ease;
+}
+.link-item:hover .link-arrow{transform:translateX(6px);color:var(--accent)}
+
+/* ========== 12. Footer ========== */
+.footer{
+  position:relative;z-index:10;
+  max-width:1200px;margin:0 auto;
+  padding:60px 36px 36px;
+  border-top:1px solid var(--hairline);
+}
+.footer-top{
+  display:flex;align-items:center;justify-content:space-between;
+  margin-bottom:32px;
+}
+.footer-brand{
+  font-family:var(--serif);font-size:20px;font-weight:500;
+  color:var(--ink-1);letter-spacing:-.01em;
+}
+.footer-beian{
+  font-family:var(--mono);font-size:11px;color:var(--ink-3);
+  letter-spacing:.06em;text-transform:uppercase;
+}
+.footer-beian a{color:var(--ink-3)}
+.footer-beian a:hover{color:var(--accent)}
+.footer-bottom{
+  font-family:var(--mono);font-size:11px;color:var(--ink-4);
+  letter-spacing:.08em;text-transform:uppercase;
+  text-align:center;padding-top:20px;border-top:1px solid var(--hairline);
+}
+
+/* ========== 13. 滚动动画初始态 ========== */
+.reveal{opacity:0;transform:translateY(24px)}
+.reveal-x{opacity:0;transform:translateX(-32px)}
+.reveal-scale{opacity:0;transform:scale(.96)}
+
+/* ========== 14. Mobile ========== */
+@media (max-width:768px){
+  .nav{padding:16px 20px}
+  .nav-links{display:none}
+  .hero{padding:0 20px}
+  .section{padding:80px 20px}
+  .about-grid{grid-template-columns:1fr;gap:40px}
+  .skills-grid{grid-template-columns:1fr;gap:16px}
+  .work-item{grid-template-columns:1fr;gap:12px;padding:22px 0}
+  .work-year{font-size:11px}
+  .project-inner{grid-template-columns:1fr;gap:24px;padding:40px 24px;text-align:center}
+  .project-logo{margin:0 auto}
+  .project-cta{margin:0 auto}
+  .links-grid{grid-template-columns:1fr}
+  .footer-top{flex-direction:column;gap:16px;text-align:center}
+  .hero-scroll{display:none}
+}
+@media (max-width:375px){
+  .skills-grid{gap:12px}
+  .skill-card{padding:20px}
+}
+
+/* ========== 15. prefers-reduced-motion ========== */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{
+    animation-duration:.01ms !important;
+    transition-duration:.01ms !important;
+  }
+  .reveal,.reveal-x,.reveal-scale{opacity:1;transform:none}
+}
+
+/* ========== 16. 滚动条美化 ========== */
+::-webkit-scrollbar{width:8px}
+::-webkit-scrollbar-track{background:var(--bg-base)}
+::-webkit-scrollbar-thumb{background:var(--ink-4);border-radius:2px}
+::-webkit-scrollbar-thumb:hover{background:var(--ink-3)}
+</style>
+</head>
+
+<body>
+
+<!-- ============ Substrate 层 ============ -->
+<div class="grain" aria-hidden="true"></div>
+<div class="bg-gen" aria-hidden="true">
+  <!-- 艮卦 SVG：底色改近黑、上阴爻改 accent 砖红、下两截阳爻改浅色 -->
+  <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="64" height="64" fill="#0d0c0a"/>
+    <rect x="12" y="18" width="40" height="6" fill="#B24E33"/>
+    <rect x="12" y="30" width="17" height="6" fill="#EAE6DF"/>
+    <rect x="35" y="30" width="17" height="6" fill="#EAE6DF"/>
+    <rect x="12" y="42" width="17" height="6" fill="#EAE6DF"/>
+    <rect x="35" y="42" width="17" height="6" fill="#EAE6DF"/>
+  </svg>
+</div>
+<div class="vignette" aria-hidden="true"></div>
+
+<!-- ============ 导航 ============ -->
+<nav class="nav" id="nav">
+  <div class="nav-brand">
+    <!-- 迷你艮卦 -->
+    <svg class="logo-mini" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+      <rect width="64" height="64" fill="transparent"/>
+      <rect x="12" y="18" width="40" height="6" fill="#B24E33"/>
+      <rect x="12" y="30" width="17" height="6" fill="#EAE6DF"/>
+      <rect x="35" y="30" width="17" height="6" fill="#EAE6DF"/>
+      <rect x="12" y="42" width="17" height="6" fill="#EAE6DF"/>
+      <rect x="35" y="42" width="17" height="6" fill="#EAE6DF"/>
+    </svg>
+    <span>YCC77 · 2026</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#about">关于</a></li>
+    <li><a href="#works">实战</a></li>
+    <li><a href="#skills">技能</a></li>
+    <li><a href="#project">壹条杠</a></li>
+    <li><a href="#links">联系</a></li>
+  </ul>
+</nav>
+
+<!-- ============ Hero ============ -->
+<header class="hero" id="hero">
+  <div class="hero-meta">
+    技术实践者 <span class="dot">·</span> 占卜传承者 <span class="dot">·</span> 邯郸
+  </div>
+  <h1 class="hero-title" id="heroTitle">杨CC</h1>
+  <p class="hero-sub">
+    五年司法鉴定经验 · 渗透测试与电子取证全栈<br>
+    <span class="accent">壹条杠数字资产分享中心</span> 创始人 · <span class="accent">TRAE Fellow</span> 邯郸社区负责人 · 邯郸AI星火荟联合发起人
+  </p>
+  <div class="hero-tags">
+    <span class="tag">SECURITY</span>
+    <span class="tag">FORENSICS</span>
+    <span class="tag">LINUX</span>
+    <span class="tag">JAVA / PYTHON / GO</span>
+    <span class="tag">八字 · 梅花易数 · 大六壬</span>
+  </div>
+  <div class="hero-scroll">
+    <span>SCROLL</span>
+    <span class="line"></span>
+  </div>
+</header>
+
+<!-- ============ 关于 ============ -->
+<section class="section" id="about">
+  <div class="section-head reveal">
+    <span class="section-num">01</span>
+    <h2 class="section-title">我是谁</h2>
+  </div>
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p>
+        2001年生，邯郸人。计算机技术深耕十余年，从基础编程到高阶网络安全，全栈开发持续不辍。
+      </p>
+      <div class="divider"></div>
+      <p>
+        司法鉴定领域五年实战经验，专职电子取证。精通 EnCase、FTK、X-Ways 等专业取证工具，擅长从海量数据中定位关键证据链，为案件侦破提供技术支撑。
+      </p>
+      <div class="divider"></div>
+      <p>
+        技术之外，深耕古典术数多年。注重「理法并重」，将八字命理、梅花易数、大六壬、风水学结合现代生活场景，探索人文与理性的平衡。
+      </p>
+    </div>
+    <ul class="about-list reveal">
+      <li>壹条杠数字资产分享中心 创始人</li>
+      <li>TRAE Fellow · Trae 邯郸社区负责人</li>
+      <li>邯郸 AI 星火荟 联合发起人</li>
+      <li>五年司法鉴定 · 电子取证实战</li>
+      <li>渗透测试 · Web / 内网 / 社会工程</li>
+      <li>八字 · 梅花易数 · 大六壬 · 风水</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 实战 ============ -->
+<section class="works" id="works">
+  <div class="section">
+    <div class="section-head reveal">
+      <span class="section-num">02</span>
+      <h2 class="section-title">我干过什么</h2>
+    </div>
+    <ul class="works-list">
+      <li class="work-item reveal">
+        <div class="work-year">2023</div>
+        <div class="work-info">
+          <h3>跨境非法交易案件 · 核心技术成员</h3>
+          <p>涉案金额 3000 万 U（约 2.2 亿人民币）。负责提取涉案人员聊天记录、转账数据及加密文件恢复，协助警方梳理资金流向，最终顺利侦破。技术方案被警方纳入典型案例库。</p>
+          <div class="work-meta">电子取证 · 加密恢复 · 资金流向追踪</div>
+        </div>
+        <span class="work-tag">FORENSICS</span>
+      </li>
+      <li class="work-item reveal">
+        <div class="work-year">2022</div>
+        <div class="work-info">
+          <h3>企业红队攻防演练 · 极限续航</h3>
+          <p>作为红队成员参与企业内网攻防演练，通过钓鱼邮件 + 漏洞利用组合突破边界。团队仅剩本人 1 人时，成功渗透至企业核心数据库服务器。获企业特别表彰。</p>
+          <div class="work-meta">红队 · 内网渗透 · 钓鱼 + 漏洞利用</div>
+        </div>
+        <span class="work-tag">RED TEAM</span>
+      </li>
+      <li class="work-item reveal">
+        <div class="work-year">2023</div>
+        <div class="work-info">
+          <h3>政务系统渗透测试 · 高危漏洞发现</h3>
+          <p>针对某市政务服务平台进行渗透测试，成功发现 SQL 注入与权限绕过两个高危漏洞，协助开发团队完成修复，保障平台覆盖的 10 万 + 市民数据安全。</p>
+          <div class="work-meta">渗透测试 · 漏洞修复 · 政务平台</div>
+        </div>
+        <span class="work-tag">PENTEST</span>
+      </li>
+      <li class="work-item reveal">
+        <div class="work-year">2024</div>
+        <div class="work-info">
+          <h3>金融平台数据泄露应急取证</h3>
+          <p>48 小时内定位泄露源头（内部员工违规拷贝），恢复被删除的用户信息备份，协助追溯数据传播路径，避免超 50 万用户信息进一步泄露，事后为平台制定数据安全管理规范。</p>
+          <div class="work-meta">应急响应 · 数据恢复 · 安全规范制定</div>
+        </div>
+        <span class="work-tag">INCIDENT</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 技能 ============ -->
+<section class="section" id="skills">
+  <div class="section-head reveal">
+    <span class="section-num">03</span>
+    <h2 class="section-title">我靠什么吃饭</h2>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-card reveal">
+      <div class="skill-num">CERT 01</div>
+      <h3>高级 Linux 工程师</h3>
+      <p>大型 Linux 服务器集群部署、运维与故障排查，独立负责千万级用户规模的服务器管理。</p>
+    </div>
+    <div class="skill-card reveal">
+      <div class="skill-num">CERT 02</div>
+      <h3>信息安全工程师（国家软考）</h3>
+      <p>国家认可中级职称，覆盖信息安全理论、网络安全防护、数据安全等领域的系统专业能力。</p>
+    </div>
+    <div class="skill-card reveal">
+      <div class="skill-num">CERT 03</div>
+      <h3>渗透测试工程师（中级）</h3>
+      <p>掌握 Web 渗透与内网渗透核心技术，独立完成中小型企业渗透测试项目。</p>
+    </div>
+    <div class="skill-card reveal">
+      <div class="skill-num">CODE</div>
+      <h3>全栈开发</h3>
+      <p>Java / Python / Go 三大语言熟练掌握，独立完成从需求分析、架构设计到上线运维的全流程开发。</p>
+      <ul>
+        <li>Java · SpringBoot</li>
+        <li>Python · FastAPI / Django</li>
+        <li>Go · Gin / Gorm</li>
+      </ul>
+    </div>
+    <div class="skill-card reveal">
+      <div class="skill-num">SECURITY</div>
+      <h3>渗透攻防</h3>
+      <p>Web 渗透、内网渗透、社会工程学测试，熟悉 OWASP Top 10，为政企客户提供渗透测试服务。</p>
+      <ul>
+        <li>OWASP Top 10</li>
+        <li>内网横向移动</li>
+        <li>社会工程学</li>
+      </ul>
+    </div>
+    <div class="skill-card reveal">
+      <div class="skill-num">DIVINATION</div>
+      <h3>古典术数传承</h3>
+      <p>深耕古典术数多年，理法并重。八字、梅花易数、大六壬、风水，结合现代生活场景提供实用参考。</p>
+      <ul>
+        <li>八字命理 · 四柱分析</li>
+        <li>梅花易数 · 快速起卦</li>
+        <li>大六壬 · 高阶术数</li>
+        <li>阳宅风水 · 布局优化</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 壹条杠 ============ -->
+<section class="project" id="project">
+  <div class="project-inner reveal">
+    <!-- 壹条杠艮卦 logo -->
+    <svg class="project-logo" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+      <rect width="64" height="64" fill="transparent"/>
+      <rect x="12" y="18" width="40" height="6" fill="#B24E33"/>
+      <rect x="12" y="30" width="17" height="6" fill="#EAE6DF"/>
+      <rect x="35" y="30" width="17" height="6" fill="#EAE6DF"/>
+      <rect x="12" y="42" width="17" height="6" fill="#EAE6DF"/>
+      <rect x="35" y="42" width="17" height="6" fill="#EAE6DF"/>
+    </svg>
+    <div class="project-info">
+      <h3>壹条杠 · 数字资产分享中心</h3>
+      <p>免费分享 1000+ 份数字资源。软件、教程、源码、网安工具、游戏、影音、设计模板。任何人可投稿，审核通过即上架。</p>
+      <div class="project-meta">hyphen.ycc77.cn</div>
+    </div>
+    <a class="project-cta" href="https://hyphen.ycc77.cn/" target="_blank" rel="noopener">Visit →</a>
+  </div>
+</section>
+
+<!-- ============ 联系 ============ -->
+<section class="section" id="links">
+  <div class="section-head reveal">
+    <span class="section-num">04</span>
+    <h2 class="section-title">联系我</h2>
+  </div>
+  <div class="links-grid">
+    <!-- B站 -->
+    <a class="link-item reveal" href="https://space.bilibili.com/500076166" target="_blank" rel="noopener">
+      <div class="link-icon">
+        <!-- B站 logo 简化版 -->
+        <svg width="32" height="32" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true">
+          <path d="M12 18h24a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H12a2 2 0 0 1-2-2V20a2 2 0 0 1 2-2zm2 4v12h4V22h-4zm16 0v12h4V22h-4zM18 10l4 4h4l4-4 2-2-6 6h-4l-6-6 2 2z"/>
+        </svg>
+      </div>
+      <div class="link-info">
+        <h4>B站 · 疯狂的杨CC</h4>
+        <div class="link-url">space.bilibili.com/500076166</div>
+      </div>
+      <span class="link-arrow">→</span>
+    </a>
+    <!-- 壹条杠 -->
+    <a class="link-item reveal" href="https://hyphen.ycc77.cn/" target="_blank" rel="noopener">
+      <div class="link-icon">
+        <!-- 迷你艮卦 -->
+        <svg width="32" height="32" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true">
+          <rect x="12" y="18" width="40" height="6"/>
+          <rect x="12" y="30" width="17" height="6"/>
+          <rect x="35" y="30" width="17" height="6"/>
+          <rect x="12" y="42" width="17" height="6"/>
+          <rect x="35" y="42" width="17" height="6"/>
+        </svg>
+      </div>
+      <div class="link-info">
+        <h4>壹条杠 · 数字资产分享中心</h4>
+        <div class="link-url">hyphen.ycc77.cn</div>
+      </div>
+      <span class="link-arrow">→</span>
+    </a>
+    <!-- GitHub -->
+    <a class="link-item reveal" href="https://github.com/ycc77cn" target="_blank" rel="noopener">
+      <div class="link-icon">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/>
+        </svg>
+      </div>
+      <div class="link-info">
+        <h4>GitHub · ycc77cn</h4>
+        <div class="link-url">github.com/ycc77cn</div>
+      </div>
+      <span class="link-arrow">→</span>
+    </a>
+    <!-- 朝阳云合作伙伴 -->
+    <a class="link-item reveal" href="https://cdse888.cn/" target="_blank" rel="noopener">
+      <div class="link-icon" style="font-family:var(--mono);font-size:13px;font-weight:700;letter-spacing:.04em">CY</div>
+      <div class="link-info">
+        <h4>朝阳云 · 站点服务商</h4>
+        <div class="link-url">cdse888.cn</div>
+      </div>
+      <span class="link-arrow">→</span>
+    </a>
+  </div>
+</section>
+
+<!-- ============ Footer ============ -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">YCC77</div>
+    <div class="footer-beian">
+      <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">冀ICP备2026001000号</a>
+    </div>
+  </div>
+  <div class="footer-bottom">YCC77.CN · ALL RIGHTS RESERVED</div>
+</footer>
+
+<!-- ============ 模块化 JS ============ -->
+<script>
+/* ======================================================================
+   模块 1：GSAP 初始化 + 艮卦背景淡入
+   依赖：gsap.min.js, ScrollTrigger.min.js（defer 加载）
+   ====================================================================== */
+(function(){
+  // 如果 GSAP 还没加载好，等一下
+  function waitGSAP(){
+    if(typeof gsap === 'undefined'){ setTimeout(waitGSAP, 50); return; }
+    initAnimations();
+  }
+  document.addEventListener('DOMContentLoaded', waitGSAP);
+
+  function initAnimations(){
+    // 能力探测：reduced-motion 全局标记
+    const RM = matchMedia('(prefers-reduced-motion:reduce)').matches;
+    gsap.registerPlugin(ScrollTrigger);
+
+    /* ---- 导航滚动时添加背景 ---- */
+    const nav = document.getElementById('nav');
+    ScrollTrigger.create({
+      start: 20,
+      onUpdate: (self) => {
+        if(self.progress > 0 || self.start > 0){ nav.classList.add('scrolled'); }
+        else{ nav.classList.remove('scrolled'); }
+      }
+    });
+    // 简化：用 scroll 事件兜底
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 20);
+    }, {passive:true});
+
+    if(RM){
+      // reduced-motion：艮卦直接可见，所有 reveal 都跳过
+      gsap.set('.bg-gen', {opacity:0.12});
+      gsap.set('.reveal, .reveal-x, .reveal-scale', {opacity:1, y:0, x:0, scale:1});
+      return;
+    }
+
+    /* ---- 艮卦背景淡入（全页滚动联动） ---- */
+    gsap.to('.bg-gen', {
+      opacity: 0.12,
+      scrollTrigger: {
+        trigger: '#hero',
+        start: 'top top',
+        end: 'bottom top',
+        scrub: 1
+      }
+    });
+
+    /* ---- Hero 标题逐字滑入 ---- */
+    const title = document.getElementById('heroTitle');
+    if(title){
+      // 把每个字符包一层 span.char
+      const chars = title.textContent.split('').map(c =>
+        `<span class="char">${c === ' ' ? '&nbsp;' : c}</span>`
+      ).join('');
+      title.innerHTML = chars;
+
+      gsap.from('#heroTitle .char', {
+        x: -40,
+        opacity: 0,
+        stagger: 0.04,
+        duration: 0.8,
+        ease: 'power3.out'
+      });
+    }
+
+    /* ---- Hero 副标题和标签 ---- */
+    gsap.from('.hero-sub', { opacity:0, y:24, delay:0.8, duration:0.8, ease:'power2.out' });
+    gsap.from('.hero-tags', { opacity:0, y:24, delay:1.0, duration:0.6, ease:'power2.out' });
+    gsap.from('.hero-meta', { opacity:0, delay:0.2, duration:0.6 });
+
+    /* ---- 通用 reveal：滚动触发 stagger ---- */
+    const reveals = document.querySelectorAll('.reveal');
+    reveals.forEach((el, i) => {
+      gsap.from(el, {
+        opacity: 0,
+        y: 32,
+        duration: 0.9,
+        ease: 'power2.out',
+        scrollTrigger: {
+          trigger: el,
+          start: 'top 88%',
+          toggleActions: 'play none none reverse'
+        }
+      });
+    });
+
+    /* ---- x 轴 reveal ---- */
+    const revealsX = document.querySelectorAll('.reveal-x');
+    revealsX.forEach(el => {
+      gsap.from(el, {
+        opacity: 0,
+        x: -32,
+        duration: 0.9,
+        ease: 'power2.out',
+        scrollTrigger: {
+          trigger: el,
+          start: 'top 88%',
+          toggleActions: 'play none none reverse'
+        }
+      });
+    });
+
+    /* ---- scale reveal ---- */
+    const revealsScale = document.querySelectorAll('.reveal-scale');
+    revealsScale.forEach(el => {
+      gsap.from(el, {
+        opacity: 0,
+        scale: 0.96,
+        duration: 0.9,
+        ease: 'power2.out',
+        scrollTrigger: {
+          trigger: el,
+          start: 'top 90%',
+          toggleActions: 'play none none reverse'
+        }
+      });
+    });
+  }
+})();
+
+/* ======================================================================
+   模块 2：锚点平滑滚动 + offset 修正（固定导航栏高度）
+   无依赖：原生 JS
+   ====================================================================== */
+(function(){
+  const NAV_H = 64; // 导航栏高度近似值
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e){
+      const target = document.querySelector(this.getAttribute('href'));
+      if(!target) return;
+      e.preventDefault();
+      const top = target.getBoundingClientRect().top + window.scrollY - NAV_H;
+      window.scrollTo({ top, behavior:'smooth' });
+    });
+  });
+})();
+</script>
+
+</body>
+</html>

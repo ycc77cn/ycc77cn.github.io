@@ -1,0 +1,16 @@
+# 垃圾文件
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+*.swp
+
+# 编辑器
+.vscode/
+.idea/
+*.sublime-workspace
+
+# 系统
+.env
+.env.local
